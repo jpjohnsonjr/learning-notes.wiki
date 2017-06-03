@@ -22,9 +22,9 @@ https://jpjohnsonjr.github.io/coursera-sandbox/
 7. Created a scratch page in the sandbox called `index.html`.
 8. In terminal, `git status` will show what has or has not been committed to the site.
 9. Using `git add .` will mark everything in the local folder for committing to the repository.
-10. Using `git commit` will upload things that have been marked to be committed. Use `-m` to add a message, i.e.:
+10. Using `git commit` will commit things that have been marked to be committed. Use `-m` to add a message, i.e.:
     >`git commit -m "My first page."`
-
+11. Using `git push` will actually upload things to the remote server.
 
 
 ## Tips and Tricks
