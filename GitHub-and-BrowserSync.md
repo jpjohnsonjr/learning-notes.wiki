@@ -15,8 +15,7 @@ These are steps that I am following to set up GiHub for use with the course.
 2. In the settings tab, activated GitHub pages and indicated that they would be placed in the "master branch"
 3. In the settings tab, received notification that the site URL will be here:
 https://jpjohnsonjr.github.io/coursera-sandbox/ 
-
-
-
+4. Note that there does not seem to be any "gh-pages" branch as suggested in the video. This is explained somewhat in the course FAQs, as noted above. 
+5. Now need to bring down to local machine. Differs from video. As explained in the FAQs, look instead for green "Clone or Download button.
 
 
