@@ -10,7 +10,6 @@ Started May 31, 2017
 * [JavaScript and JQuery: Interactive Front-End Web Development](https://www.amazon.com/JavaScript-JQuery-Interactive-Front-End-Development/dp/1118531647) by John Duckett (Instructor's top pick for Javascript)
 
 ### Module 1: Introduction to HTML5
-Areas covered:
 #### Development Environment Set-up
 * **Tools:** Get GitHub account, Google Chrome, Sublime Text 3 code editor, Git, BrowserSync, and NodeJS
 * **MacOS Set-up:** Prepare Mac with tools
