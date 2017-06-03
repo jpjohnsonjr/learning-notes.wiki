@@ -9,4 +9,8 @@ The HTML5 module included an introduction and demonstration of how to set up and
 * Git doesn't have an "automatic page generator" as shown in the video.
 * As explained in the [course FAQs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/FAQ.md), many updates have been made to GitHub since the video was produced
 
+## Steps
+These are steps that I am following to set up GiHub for use with the course.
+1. Created a new repository called **[coursera-sandbox](https://gihub.com/jpjohnsonjr/coursera-sandbox)**
+
 
