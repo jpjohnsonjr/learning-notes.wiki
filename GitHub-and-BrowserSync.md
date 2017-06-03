@@ -19,4 +19,14 @@ https://jpjohnsonjr.github.io/coursera-sandbox/
 5. Now need to bring down to local machine. Differs from video. As explained in the FAQs, look instead for green "Clone or Download" button.
 6. Opened terminal and cloned coursera-sandbox repository using this command:
     >`git clone https://github.com/jpjohnsonjr/coursera-sandbox.git`
+7. Created a scratch page in the sandbox called `index.html`.
+8. In terminal, `git status` will show what has or has not been committed to the site.
+9. Using `git add .` will mark everything in the local folder for committing to the repository.
+10. Using `git commit` will upload things that have been marked to be committed. Use `-m` to add a message, i.e.:
+    >`git commit -m "My first page."`
 
+
+
+## Tips and Tricks
+Here are a few shortcuts learned during this demo:
+* In SublimeText, Typing `html` and then pressing `control-space` will automatically generate the basic html template.
