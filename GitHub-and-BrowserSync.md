@@ -33,7 +33,7 @@ These are notes from a test of browser-sync. Still trying to figure the best use
 2. The switch `--server` turns it into a local http server
 3. The switch `--directory` will give a listing of the directory currently in right now
 4. Switch `--files` will tell it which files to watch for `"*"` will load all files. 
-5. Video suggests this is supposed to open a browser window but it did not for me.
+5. Video suggests this is supposed to open a browser window but it did not for me. However, making changes and then saving the file did automatically show the changes locally as expected. 
 
 ## Tips and Tricks
 Here are a few shortcuts learned during this demo:
