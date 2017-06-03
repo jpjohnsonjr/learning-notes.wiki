@@ -9,8 +9,8 @@ The HTML5 module included an introduction and demonstration of how to set up and
 * Git doesn't have an "automatic page generator" as shown in the video.
 * As explained in the [course FAQs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/FAQ.md), many updates have been made to GitHub since the video was produced
 
-## Steps
-These are steps that I am following to set up GiHub for use with the course.
+## GitHub Steps
+These are steps that I am following to set up GitHub for use with the course.
 1. Created a new repository called **[coursera-sandbox](https://gihub.com/jpjohnsonjr/coursera-sandbox)**
 2. In the settings tab, activated GitHub pages and indicated that they would be placed in the "master branch"
 3. In the settings tab, received notification that the site URL will be here:
@@ -25,6 +25,14 @@ https://jpjohnsonjr.github.io/coursera-sandbox/
 10. Using `git commit` will commit things that have been marked to be committed. Use `-m` to add a message, i.e.:
     >`git commit -m "My first page."`
 11. Using `git push` will actually upload things to the remote server.
+
+## Browser-Sync Demo
+These are notes from a test of browser-sync. Still trying to figure the best use of browser-sync, but as near as I can figure it is a tool for making Web development faster. 
+1. To activate in the command line:
+    >Enter `browser-sync start --server --directory --files "*"`
+2. The switch `--server` turns it into a local http server
+3. The switch `--directory` will give a listing of the directory currently in right now
+4. Switch `--files` will tell it which files to watch for `"*"` will load all files. 
 
 
 ## Tips and Tricks
