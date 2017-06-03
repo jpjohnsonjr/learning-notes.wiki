@@ -13,6 +13,9 @@ The HTML5 module included an introduction and demonstration of how to set up and
 These are steps that I am following to set up GiHub for use with the course.
 1. Created a new repository called **[coursera-sandbox](https://gihub.com/jpjohnsonjr/coursera-sandbox)**
 2. In the settings tab, activated GitHub pages and indicated that they would be placed in the "master branch"
+3. In the settings tab, received notification that the site URL will be here:
+https://jpjohnsonjr.github.io/coursera-sandbox/ 
+
 
 
 
