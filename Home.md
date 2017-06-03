@@ -11,6 +11,9 @@ Started May 31, 2017
 
 ### Module 1: Introduction to HTML5
 Areas covered:
-* **Development environment set-up:** Get GitHub account, Google Chrome, Sublime Text 3 code editor, Git, BrowserSync, and NodeJS
+#### Development Environment Set-up
+* **Tools:** Get GitHub account, Google Chrome, Sublime Text 3 code editor, Git, BrowserSync, and NodeJS
 * **MacOS Set-up:** Prepare Mac with tools
 * [[GitHub and BrowserSync]]
+* **Resources for Asking Questions:** [stackoverflow.com](http://stackoverflow.com), [jsfiddle.net](https://jsfiddle.net), [codepen.io](http://codepen.io), css-tricks.com(http://css-tricks.com)
+#### HTML5 Basics 
