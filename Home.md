@@ -16,4 +16,5 @@ Started May 31, 2017
 * [[GitHub and BrowserSync]]
 * **Resources for Asking Questions:** [stackoverflow.com](http://stackoverflow.com), [jsfiddle.net](https://jsfiddle.net), [codepen.io](http://codepen.io), css-tricks.com(http://css-tricks.com)
 #### HTML Basics 
-* **Lecture 1: What is HTML?** - Includes a discussion of [[Technologies That Drive the Web]]
+* **Lecture 1: What is HTML?** Includes a discussion of [[Technologies That Drive the Web]]
+* **Lecture 2: Relevant History of HTML:** Includes a discussion of [[web standards organizations|Web Standards Organizations]]
