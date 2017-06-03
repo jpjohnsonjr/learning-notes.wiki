@@ -13,4 +13,4 @@ Started May 31, 2017
 Areas covered:
 * **Development environment set-up:** Get GitHub account, Google Chrome, Sublime Text 3 code editor, Git, BrowserSync, and NodeJS
 * **MacOS Set-up:** Prepare Mac with tools
-* [[**GitHub and BrowserSync Demo**]]
+* [[GitHub and BrowserSync]]
