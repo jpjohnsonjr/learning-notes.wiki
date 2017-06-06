@@ -18,4 +18,4 @@ Started May 31, 2017
 #### HTML Basics 
 * **Lecture 1: What is HTML?** Includes a discussion of [[Technologies That Drive the Web]]
 * **Lecture 2: Relevant History of HTML:** Includes a discussion of [[web standards organizations|Web Standards Organizations]]
-* **Lecture 3: Anatomy of an HTML Tag
+* **Lecture 3: Anatomy of an HTML Tag:**
