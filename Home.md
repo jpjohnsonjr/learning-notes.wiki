@@ -24,4 +24,5 @@ Started May 31, 2017
 
 #### Essential HTML5 Tags
 * **Lecture 6: Heading Elements (and some new HTML5 semantic comments):** Includes discussion of [[Semantic HTML Elements]]
-* **Lecture 7: Lists:** 
+* **Lecture 7: Lists** 
+* **Lecture 8: HTML Character Entity References:** Discussion of how to [["escape" characters|Characters to Escape]] that are usually used in the syntax of HTML.
