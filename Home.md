@@ -21,3 +21,6 @@ Started May 31, 2017
 * **Lecture 3: Anatomy of an HTML Tag:** Includes a discussion of tags that have no closing, attributes, spacing rules in tags, self-closing tags
 * **Lecture 4: [[Basic HTML Document Structure]]**
 * **Lecture 5: [[HTML Content Models]]**
+
+#### Essential HTML5 Tags
+* **Lecture 6: Heading Elements (and some new HTML5 semantic comments):** Includes discussion of [[Semantic HTML Elements]]
