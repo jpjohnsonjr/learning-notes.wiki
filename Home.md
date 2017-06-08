@@ -9,6 +9,9 @@ Started May 31, 2017
 * [HTML and CSS: Design and Build Websites](https://www.amazon.com/HTML-CSS-Design-Build-Websites/dp/1118008189) by John Duckett (Instructor's top pick for HTML / CSS)
 * [JavaScript and JQuery: Interactive Front-End Web Development](https://www.amazon.com/JavaScript-JQuery-Interactive-Front-End-Development/dp/1118531647) by John Duckett (Instructor's top pick for Javascript)
 
+### Resources
+* [Course FAQs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/FAQ.md)
+
 ### Module 1: Introduction to HTML5
 #### Development Environment Set-up
 * **Tools:** Get GitHub account, Google Chrome, Sublime Text 3 code editor, Git, BrowserSync, and NodeJS
