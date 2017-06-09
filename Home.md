@@ -31,3 +31,6 @@ Started May 31, 2017
 * **Lecture 8: HTML Character Entity References:** Discussion of how to [["escape" characters|Characters to Escape]] that are usually used in the syntax of HTML.
 * **Lecture 9: Creating Links:** Internal links, titles for links, linking `<div>` tags, idea that an `<a>` tag is both a flow element and a phrasing element
 * **Lecture 10: Displaying Images:** Using `<height>` and `<width>` attributes, accessing Chrome Developer Tools (`option-command-i` on a mac)
+
+## Week 2
+Started June 8, 2017
