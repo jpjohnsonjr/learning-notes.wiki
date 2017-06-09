@@ -37,3 +37,6 @@ Started May 31, 2017
 Started June 8, 2017
 
 ### Module 2: Introduction to CSS3
+
+#### Cascading Style Sheets Basics
+* **Lecture 11: Power of CSS:** "Structure alone is not enough; see [CSS Zen Garden: The Beauty of CSS Design](www.csszengarden.com)
