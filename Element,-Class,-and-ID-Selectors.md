@@ -9,3 +9,16 @@ Specifies element name. For example:
     }
 
 "Color all text inside of `<p>` elements blue."
+
+## Class Selectors
+Creates a class that can be used to insert into an element. For example:
+
+    .blue {
+      color: blue;
+    }
+
+"Color everything to which this class has been added blue." For example:
+
+    <p class="blue"> ... </p>
+    <div class="blue"> ... </div>
+
