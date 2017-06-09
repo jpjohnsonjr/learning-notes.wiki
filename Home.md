@@ -41,3 +41,4 @@ Started June 8, 2017
 #### Cascading Style Sheets Basics
 * **Lecture 11: Power of CSS:** "Structure alone is not enough; see [CSS Zen Garden: The Beauty of CSS Design](www.csszengarden.com)
 * **Lecture 12: [[Anatomy of a CSS Rule]]** 
+* **Lecture 13: [[Element, Class, and ID Selectors]]**
