@@ -11,3 +11,5 @@ In the example above:
 * `color` is a _property_
 * `blue;` is a _declaration_
 
+All of it together is the _stylesheet_. In the example shown, stylesheet has been placed directly into the `<head>` portion of the file. Will explain later where it should really go. 
+
