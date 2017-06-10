@@ -67,4 +67,4 @@ This means "Every `p` that is inside (at any level) an element with `class="colo
       color: blue;
     }
 
-This means "Every element with `class="colored" that is a direct child of `article` element. 
+This means "Every element with `class="colored"` that is a direct child of `article` element. 
