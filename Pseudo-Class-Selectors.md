@@ -16,7 +16,7 @@ There are many pseudo-class selectors. Course covers at this point:
 * `:visited` - Used to style how a link looks _after_ it has been visited
 * `:hover` - Used to style link that is being moused over
 * `:active` - Used to style link that is active
-* `:nth-child(...)`
+* `:nth-child(...)`- Used to target a specific child element of an element
 
 ### Usage
 
@@ -38,4 +38,10 @@ There are many pseudo-class selectors. Course covers at this point:
     a:hover, a:active {
       _background-color_: red;
       _color_: purple
+    }
+
+**Syntax of `:nth-child`
+
+    header li:nth-child(3) {
+      _font-size_: 24px;
     }
