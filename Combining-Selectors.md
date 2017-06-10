@@ -68,3 +68,8 @@ This means "Every `p` that is inside (at any level) an element with `class="colo
     }
 
 This means "Every element with `class="colored"` that is a direct child of `article` element. 
+
+Not covered in the course:
+
+* Adjacent sibling selector (selector + selector)
+* General sibling selector (selector ~ selector)
