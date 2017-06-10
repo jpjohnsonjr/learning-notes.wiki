@@ -34,3 +34,23 @@ Read from right to left. We are targeting in this example every `<p>` element th
     </article>
 
 Blue styling will be applied in this example to text within the first `<p>` tags.
+
+## Descendent Selector
+For example:
+
+    article p {
+      color: blue;
+    }
+
+Targets any element inside of an `<article>` element, at any level, even if it is not a direct child. Returning to the earlier example: 
+
+    <article> ...
+      <p> ... </p>
+    </article>
+    ...
+    <p> ... </p>
+    <article> ...
+      <div><p> ... </p></div>
+    </article>
+
+This time, both the `<p>` tags that are the direct child of `<article>` and the ones that are within `<div>` will be affected by the styling, but not the ones that are outside of all tags. 
