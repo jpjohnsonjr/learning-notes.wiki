@@ -43,3 +43,4 @@ Started June 8, 2017
 * **Lecture 12: [[Anatomy of a CSS Rule]]** 
 * **Lecture 13: [[Element, Class, and ID Selectors]]**
 * **Lecture 14: [[Combining Selectors]]**
+* **Lecture 15: [[Pseudo-Class Selectors]]**
