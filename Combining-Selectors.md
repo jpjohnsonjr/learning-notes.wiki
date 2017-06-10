@@ -33,3 +33,4 @@ Read from right to left. We are targeting in this example every `<p>` element th
       <div><p> ... </p></div>
     </article>
 
+Blue styling will be applied in this example to text within the first `<p>` tags.
