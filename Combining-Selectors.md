@@ -54,3 +54,17 @@ Targets any element inside of an `<article>` element, at any level, even if it i
     </article>
 
 This time, both the `<p>` tags that are the direct child of `<article>` and the ones that are within `<div>` will be affected by the styling, but not the ones that are outside of all tags. 
+
+## Other Ways of Combining
+
+    .colored p {
+      color: blue;
+    }
+
+This means "Every `p` that is inside (at any level) an element with `class="colored"`.
+
+    article > .colored {
+      color: blue;
+    }
+
+This means "Every element with `class="colored" that is a direct child of `article` element. 
