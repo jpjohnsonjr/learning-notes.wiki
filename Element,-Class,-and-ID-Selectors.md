@@ -25,6 +25,7 @@ Creates a class that can be used to insert into an element. For example:
 Every element that you want to apply that class to has to have that name. Not required that every element has a class, but have to add the class in order to apply it. 
 
 ## ID Selectors
+Because it's attached to the ID attribute, will only be usable once in the whole document. 
 
 Defining:
 
@@ -52,4 +53,6 @@ Usage:
     <p> ... </p>
     <div> ... </div>
 
-Any `<div>` will be blue. For the `<p>` tags shown, only those to which class "blue" has been applied will be blue. 
+Any `<div>` will be blue. For the `<p>` tags shown, only those to which class "blue" has been applied will be blue.
+
+ 
