@@ -40,7 +40,7 @@ There are many pseudo-class selectors. Course covers at this point:
       _color_: purple
     }
 
-**Syntax of `:nth-child`
+**Syntax of `:nth-child`**
 
     header li:nth-child(3) {
       _font-size_: 24px;
