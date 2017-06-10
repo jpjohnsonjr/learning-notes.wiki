@@ -46,3 +46,8 @@ There are many pseudo-class selectors. Course covers at this point:
       _font-size_: 24px;
     }
 
+If this application seems unclear, can be used also as follows:
+
+    section div:nth-child(odd) { ...
+
+The above code will apply the styling to the odd-numbered children in the list. Useful for zebra striping tables, for example. 
