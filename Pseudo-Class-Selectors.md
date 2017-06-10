@@ -16,7 +16,7 @@ There are many pseudo-class selectors. Course covers at this point:
 * `:visited` - Used to style how a link looks _after_ it has been visited
 * `:hover` - Used to style link that is being moused over
 * `:active` - Used to style link that is active
-* `:nth-child(...)
+* `:nth-child(...)`
 
 ### Usage
 
