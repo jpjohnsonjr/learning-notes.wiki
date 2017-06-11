@@ -10,4 +10,12 @@ Start with the desired specific font, then a common generic version, followed by
 
 This means: "Prefer 'Times New Roman"; if not available, use something from the Times family; if that's not available, at least use a serif font.
 
+### _color_
+
+While most of the examples in the course so far use literal names, may be better to use hexidecimal values, i.e.:
+
+    color: #0000ff
+
+List of color codes is available on [[CSS Resources]] page.
+
 
