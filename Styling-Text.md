@@ -28,5 +28,15 @@ Most commonly, this is whether the font is italic or normal, i.e.,
     font-style: italic;
 
 
+---
+### _font-weight_
+
+Used to make the text bold or not. Can be specified w/ weights of 0-900, but is most commonly just expressed as:
+
+    font-weight: bold;
+
+
+
+
 
 
