@@ -18,4 +18,12 @@ While most of the examples in the course so far use literal names, may be better
 
 List of color codes is available on [[CSS References]] page.
 
+### _font-style_
+
+Most commonly, this is whether the font is italic or normal, i.e., 
+
+    font-style: italic;
+
+
+
 
