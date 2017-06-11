@@ -74,3 +74,4 @@ The most specific selector combination wins. Can by thought of as a "score", arr
  </tbody>
 </table>
 
+Precedence rules can be overridden with the switch `!important;` but this should be used with _extreme caution_ as it will create a "maintenance nightmare on a real-world project.
