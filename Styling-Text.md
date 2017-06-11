@@ -16,6 +16,6 @@ While most of the examples in the course so far use literal names, may be better
 
     color: #0000ff
 
-List of color codes is available on [[CSS Resources]] page.
+List of color codes is available on [[CSS References]] page.
 
 
