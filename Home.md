@@ -44,4 +44,7 @@ Started June 8, 2017
 * **Lecture 13: [[Element, Class, and ID Selectors]]**
 * **Lecture 14: [[Combining Selectors]]**
 * **Lecture 15: [[Pseudo-Class Selectors]]**
+
+#### CSS Rules Conflict Resolution and Text Styling
 * **Lecture 16: [[Style Placement]]**
+* **Lecture 17, Part 1: Conflict Resolution]]**
