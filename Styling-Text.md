@@ -35,7 +35,43 @@ Used to make the text bold or not. Can be specified w/ weights of 0-900, but is 
 
     font-weight: bold;
 
+---
+### _font-size_
 
+Specifies font size in pixels. For example:
+
+    font-size: 24px;
+
+Default size for most browsers is about 16px. Don't confuse with points. Points are for print. Pixels for on-screen. Pixels are considered absolute, but they do have a relative component related to the device. High-resolution displays display a sharper image by providing higher dpi; for low DPI devices, one pixel is one device pixel dot, for higher resolution, multiple. 
+
+---
+### _text-transform_
+
+Using:
+
+    text-transform: capitalize;
+
+... will transform every word to start with capital letter.
+
+Others:
+
+    text-transform: lowercase;
+
+... forces all letters to be lowercase.
+
+    text-transform: uppercase;
+
+... forces everything into capital letters.
+
+---
+### _text-align_
+
+Attributes:
+
+* `center`
+* `left`
+* `right`
+* `justify`
 
 
 
