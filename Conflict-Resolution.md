@@ -1,4 +1,6 @@
-## Concepts in Cascading Algorithms
+## Concepts in Cascading Algorithm
+
+Provides precise control over targeting content while allowing maximum re-use of styles across website. Key concepts:
 
 * **Origin (or Origin Precedence)** 
 * **Merge**
