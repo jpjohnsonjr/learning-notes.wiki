@@ -16,7 +16,7 @@ Method:
     <title>Style Placement</title>
     <link rel="stylesheet" href="style.css">
 
-These carry filename like `style.css`
+These carry filename like `style.css`. This is a best practice. 
 
 
 
