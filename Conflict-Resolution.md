@@ -28,8 +28,19 @@ The most specific selector combination wins. Can by thought of as a "score", arr
 
 <table>
 <tr>
-<th>Style</th>
+<th>Style="..."</th>
 <th>ID</th>
+<th>Class, pseudo-class, attribute</th>
+<th>No. of elements</th>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
 
 </table>
 
