@@ -27,12 +27,14 @@ If a property is specified on an element, every child element will inherit that 
 The most specific selector combination wins. Can by thought of as a "score", arranging four types of properties out, left to right:
 
 <table>
+<thead>
 <tr>
 <th>Style="..."</th>
 <th>ID</th>
 <th>Class, pseudo-class, attribute</th>
 <th>No. of elements</th>
 </tr>
+</thead>
 <tr>
 <td></td>
 <td></td>
@@ -41,8 +43,24 @@ The most specific selector combination wins. Can by thought of as a "score", arr
 </tr>
 </table>
 
+For example ...
 
+    <h2 style="color: green;">
+
+Gets this score ...
+
+<thead>
+<tr>
+<th>Style="..."</th>
+<th>ID</th>
+<th>Class, pseudo-class, attribute</th>
+<th>No. of elements</th>
+</tr>
+</thead>
+<tr>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
 </table>
-
-`style="..."`    `ID`    `Class, pseudo-class, attribute`    `No. of elements`
-
