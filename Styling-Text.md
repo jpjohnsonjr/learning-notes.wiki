@@ -73,6 +73,34 @@ Attributes:
 * `right`
 * `justify`
 
+## Relative font sizing
+
+Two covered:
+* Percent
+* ems
+
+Relative sizing has a cumulative effect. So, specifying a percent size increase followed by an em increase will measure the ems in terms of the already-increased size. 
+
+---
+### Percent
+
+Usage:
+
+    body {
+      font-size: 120%;
+    }
+
+Increase the font size to 120% of the default. (For most browsers, calculates to a little over 19px.)
+
+---
+### ems
+
+An em is a unit of measurement equivalent to the width of the letter `m` in the given font. Usage:
+
+    font-size: 2em;
+
+
+
 
 
 
