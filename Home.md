@@ -48,3 +48,4 @@ Started June 8, 2017
 #### CSS Rules Conflict Resolution and Text Styling
 * **Lecture 16: [[Style Placement]]**
 * **Lecture 17: [[Conflict Resolution]]**
+* **Lecture 18: [[Styling Text]]
