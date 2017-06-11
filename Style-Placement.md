@@ -8,6 +8,7 @@ Style placement can affect how reusable styles are as well as which styles overr
 * External to the page and linked back in: External style sheets. _External Stylesheets_
 
 **External Stylesheets**
+
 Method:
 
     <html>
