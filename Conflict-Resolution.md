@@ -14,7 +14,7 @@ For external CSS, declared at the spot where it's linked to. When not in conflic
 ### Inheritance
 DOM Tree - Document Object Model. 
 
-    Body - x
+    Body - _x_
       element - xy
         element - xy
         element - xy
