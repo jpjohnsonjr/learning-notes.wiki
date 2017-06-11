@@ -27,6 +27,9 @@ If a property is specified on an element, every child element will inherit that 
 The most specific selector combination wins. Can by thought of as a "score", arranging four types of properties out, left to right:
 
 <table>
+<tr>
+<th>Style</th>
+<th>ID</th>
 
 </table>
 
