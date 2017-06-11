@@ -79,7 +79,7 @@ Two covered:
 * Percent
 * ems
 
-Relative sizing has a cumulative effect. So, specifying a percent size increase followed by an em increase will measure the ems in terms of the already-increased size. 
+Relative sizing has a cumulative effect. So, specifying a percent size increase followed by an em increase will measure the ems in terms of the already-increased size. Specifying 2em and then 2em again in a child element will make the result actually 4em.
 
 ---
 ### Percent
