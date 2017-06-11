@@ -27,40 +27,50 @@ If a property is specified on an element, every child element will inherit that 
 The most specific selector combination wins. Can by thought of as a "score", arranging four types of properties out, left to right:
 
 <table>
-<thead>
-<tr>
-<th>Style="..."</th>
-<th>ID</th>
-<th>Class, pseudo-class, attribute</th>
-<th>No. of elements</th>
-</tr>
-</thead>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
+ <thead>
+  <tr>
+   <th>Code Example</th>
+   <th>Style="..."</th>
+   <th>ID</th>
+   <th>Class, pseudo-class, attribute</th>
+   <th>No. of elements</th>
+   <th>Comments</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>
+     h2 style="color: green;"
+   </td>
+   <td>1</td>
+   <td>0</td>
+   <td>0</td>
+   <td>0</td>
+   <td>Gets highest-possible score because specifying the CSS style directly on the element generally overrides everything else.</td>
+  </tr>
+   <td>div p { color: green; }</td>
+   <td>0</td>
+   <td>0</td>
+   <td>0</td>
+   <td>2</td>
+   <td>Specifies style for two elements; therefore, number of elements box gets value of '2'.</td>
+  </tr>
+  <tr>
+   <td>div #myParag { color: blue; } </td>
+   <td>0</td>
+   <td>1</td>
+   <td>0</td>
+   <td>1</td>
+   <td>Not using style attribute, but uses an ID attribute. Uses no class. Impacts one element. Score = 101. Could have "won" over the next row by not specifying div element at all.</td>
+  </tr>
+  <tr>
+   <td>div.big p { color: green; }</td>
+   <td>0</td>
+   <td>0</td>
+   <td>1</td>
+   <td>2</td>
+   <td>No style attribute or ID attribute. Uses 1 class and 2 elements. Final score: 12. If in conflict with the previous row, the previous row would win and the paragraph would be blue and not green.</td>
+  </tr>
+ </tbody>
 </table>
 
-For example ...
-
-    <h2 style="color: green;">
-
-Gets this score ...
-
-<thead>
-<tr>
-<th>Style="..."</th>
-<th>ID</th>
-<th>Class, pseudo-class, attribute</th>
-<th>No. of elements</th>
-</tr>
-</thead>
-<tr>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-</tr>
-</table>
