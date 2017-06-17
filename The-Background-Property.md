@@ -1,0 +1,2 @@
+## About
+A simple background color can be set using the `background-color` attribute. Can also apply an image using `background-image: url("[filename]")`. The filename has to be relative to the way the CSS file is served in the browser.
