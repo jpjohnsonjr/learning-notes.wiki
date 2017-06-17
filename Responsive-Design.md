@@ -3,7 +3,7 @@ Responsive design is meant to address the challenge that people browse website o
 
 "Content is like water" - It should be the same but fills to the shape of the container. Content verbosity or its visual delivery may change. Some parts of the site may be hidden in the mobile site.
 
-An alternative to a responsive design is a "server-site" technology. Issues with this approach: 
+An alternative to a responsive design is a "server-side" technology. Issues with this approach: 
 
 * High risk of feature diversion
 * Mobile devices too varied in size among themselves; sacrifices user experience
@@ -28,6 +28,13 @@ The most common layout in responsive design is a 12-column grid responsive layou
 * 12 col = 100%
 
 Allows also nested layout.
+
+### Considerations for mobile sites
+
+Mobile sites will zoom out unless you tell them otherwise. Need this metatag: 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
 
 
 
