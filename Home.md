@@ -18,7 +18,7 @@ Started May 31, 2017
 
 ### Module 1: Introduction to HTML5
 * [[Development Environment Set-up]]
-* [[HTML Basics - Lectures 1 to 5]] 
+* [[HTML Basics: Lectures 1 to 5]] 
 
 
 #### Essential HTML5 Tags
