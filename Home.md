@@ -5,14 +5,14 @@ Notes from Coursera Johns Hopkins Course
 ## Contents
 * [Recommended Books](#books)
 * [Week 1](#Week1)
- * [Resources](#resources)
- * [Module 1: Introduction to HTML5](#html5)
+  * [Resources](#resources)
+  * [Module 1: Introduction to HTML5](#html5)
 * [Week 2](#Week2)
- * [Intro to CSS3](#css3)
-   * [CSS Basics](#cssbasics)
-   * [CSS Rules Conflict Resolution and Text Styling](#conflicts)
-   * [The Box Model and Layout](#boxmodel)
-   * [Introduction to Responsive Design](#responsive)
+  * [Intro to CSS3](#css3)
+    * [CSS Basics](#cssbasics)
+    * [CSS Rules Conflict Resolution and Text Styling](#conflicts)
+    * [The Box Model and Layout](#boxmodel)
+    * [Introduction to Responsive Design](#responsive)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
