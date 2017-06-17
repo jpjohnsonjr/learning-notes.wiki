@@ -1,6 +1,9 @@
 # HTML, CSS, and Javascript Course Notes
 Notes from Coursera Johns Hopkins Course
 
+[[## Recommended Books]]
+
+
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
 See especially:
 * [Web Design with HTML, CSS, JavaScript and jQuery Set](https://www.amazon.com/Web-Design-HTML-JavaScript-jQuery/dp/****1118907442) by Jon Duckett (Instructor's top pick)
