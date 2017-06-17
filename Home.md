@@ -26,8 +26,4 @@ Started June 8, 2017
 * [[Cascading Style Sheets Basics: Lectures 11 to 15]]
 * [[CSS Rules Conflict Resolution and Text Styling: Lectures 16 to 18]]
 * [[The Box Model and Layout: Lectures 19 to 22]]
-
-
-#### Introduction to Responsive Design
-* **Lecture 23: [[Media Queries]]**
-* **Lecture 24: [[Responsive Design]]**
+* [[Introduction to Responsive Design: Lectures 23 to 24]]
