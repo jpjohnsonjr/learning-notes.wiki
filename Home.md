@@ -51,4 +51,5 @@ Started June 8, 2017
 * **Lecture 18: [[Styling Text]]**
 
 #### The Box Model and Layout
-* **Lecture 19: [[The Box Model]]
+* **Lecture 19: [[The Box Model]]**
+* **Lecture 20: [[The Background Property]]**
