@@ -54,4 +54,4 @@ Started June 8, 2017
 * **Lecture 19: [[The Box Model]]**
 * **Lecture 20: [[The Background Property]]**
 * **Lecture 21: [[Positioning Elements by Floating]]**
-* **Lecture22: [[Relative and Absolute Element Positioning]]**
+* **Lecture 22: [[Relative and Absolute Element Positioning]]**
