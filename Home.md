@@ -37,6 +37,8 @@ Started May 31, 2017
 * **MacOS Set-up:** Prepare Mac with tools
 * [[GitHub and BrowserSync]]
 * **Resources for Asking Questions:** [stackoverflow.com](http://stackoverflow.com), [jsfiddle.net](https://jsfiddle.net), [codepen.io](http://codepen.io), css-tricks.com(http://css-tricks.com)
+
+
 #### HTML Basics
 * **Lecture 1: What is HTML?** Includes a discussion of [[Technologies That Drive the Web]]
 * **Lecture 2: Relevant History of HTML:** Includes a discussion of [[web standards organizations|Web Standards Organizations]]
@@ -49,6 +51,8 @@ Started May 31, 2017
 * **Lecture 8: HTML Character Entity References:** Discussion of how to [["escape" characters|Characters to Escape]] that are usually used in the syntax of HTML.
 * **Lecture 9: Creating Links:** Internal links, titles for links, linking `<div>` tags, idea that an `<a>` tag is both a flow element and a phrasing element
 * **Lecture 10: Displaying Images:** Using `<height>` and `<width>` attributes, accessing Chrome Developer Tools (`option-command-i` on a mac)
+
+[Back to top](#start)
 
 <a name="Week2"></a>
 ## Week 2
