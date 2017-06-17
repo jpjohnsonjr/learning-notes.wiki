@@ -15,4 +15,8 @@ The element is NOT taken out of normal document flow. Original spot is preserved
       left: 50px;
     }
 
-This means the offset is 50px _from_ the left and 50px _from_ the top, so it's below and two the right of its default position. 
+This means the offset is 50px _from_ the left and 50px _from_ the top, so it's below and two the right of its default position. Can also use negative values.
+
+### Absolute Positioning
+
+All offsets are relative to the position of the nearest ancestor which has positioning set on it, other than static. Setting position of absolute takes element out of normal document flow. If container element is offset, everything else in container element is offset. 
