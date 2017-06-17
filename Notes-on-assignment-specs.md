@@ -1,6 +1,6 @@
 Here is what you will need to complete the assignment:
 
-1. Create a GitHub.com account and a repository.
+1. **DONE: **Create a GitHub.com account and a [repository](https://github.com/jpjohnsonjr/coursera-assignments). 
 
 2. (If you haven't already) Follow the Development Setup Video (beginning of Module 1) instructions on how to create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., GitHub.io domain name. You will need to provide that URL for your peer review.
 
