@@ -38,3 +38,7 @@ Creating the max as 1200 in the second query would cause conflict; both styles w
 
 * "Large Devices" typically anything at least 1200px wide.
 * To measure screen size on mac, use `command` `option` `i`, which will call up Chrome developer tool. Pixel size can be found in the upper right corner; measures dynamically as screen is re-sized. 
+* Medium sized pixels are about 992px - 1199px. (These ranges come from the Twitter bootstrap.)
+* Chrome developer tools include a cell-phone mode, device size.
+
+
