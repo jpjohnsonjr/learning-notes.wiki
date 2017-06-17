@@ -1,3 +1,4 @@
+<a name="start"></a>
 # HTML, CSS, and Javascript Course Notes
 Notes from Coursera Johns Hopkins Course
 
