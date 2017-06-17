@@ -14,6 +14,7 @@ Notes from Coursera Johns Hopkins Course
     * [The Box Model and Layout](#boxmodel)
     * [Introduction to Responsive Design](#responsive)
     * [Introduction to Twitter Bootstrap](#twitter)
+   * [Module 2 Assignment](#mod2assignment) 
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
