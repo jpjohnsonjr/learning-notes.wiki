@@ -18,15 +18,9 @@ Started May 31, 2017
 
 ### Module 1: Introduction to HTML5
 * [[Development Environment Set-up]]
-* [[HTML Basics: Lectures 1 to 5]] 
+* [[HTML Basics: Lectures 1 to 5]]
+* [[Essential HTML5 Tags: Lectures 6 to 10]]
 
-
-#### Essential HTML5 Tags
-* **Lecture 6: Heading Elements (and some new HTML5 semantic comments):** Includes discussion of [[Semantic HTML Elements]]
-* **Lecture 7: Lists** 
-* **Lecture 8: HTML Character Entity References:** Discussion of how to [["escape" characters|Characters to Escape]] that are usually used in the syntax of HTML.
-* **Lecture 9: Creating Links:** Internal links, titles for links, linking `<div>` tags, idea that an `<a>` tag is both a flow element and a phrasing element
-* **Lecture 10: Displaying Images:** Using `<height>` and `<width>` attributes, accessing Chrome Developer Tools (`option-command-i` on a mac)
 
 ## Week 2
 Started June 8, 2017
