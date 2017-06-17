@@ -45,6 +45,9 @@ Started May 31, 2017
 * **Lecture 3: Anatomy of an HTML Tag:** Includes a discussion of tags that have no closing, attributes, spacing rules in tags, self-closing tags
 * **Lecture 4: [[Basic HTML Document Structure]]**
 * **Lecture 5: [[HTML Content Models]]**
+
+[Back to top](#start)
+
 #### Essential HTML5 Tags: Lectures 6 to 10
 * **Lecture 6: Heading Elements (and some new HTML5 semantic comments):** Includes discussion of [[Semantic HTML Elements]]
 * **Lecture 7: Lists** 
@@ -69,6 +72,8 @@ Started June 8, 2017
 * **Lecture 14: [[Combining Selectors]]**
 * **Lecture 15: [[Pseudo-Class Selectors]]**
 
+[Back to top](#start)
+
 <a name="conflicts"></a>
 #### CSS Rules Conflict Resolution and Text Styling
 * **Lecture 16: [[Style Placement]]**
@@ -82,12 +87,18 @@ Started June 8, 2017
 * **Lecture 21: [[Positioning Elements by Floating]]**
 * **Lecture 22: [[Relative and Absolute Element Positioning]]**
 
+[Back to top](#start)
+
 <a name="responsive"></a>
 #### Introduction to Responsive Design
 * **Lecture 23: [[Media Queries]]**
 * **Lecture 24: [[Responsive Design]]**
 
+[Back to top](#start)
+
 <a name="twitter"></a>
 #### Introduction to Twitter Bootstrap
 * **Lecture 25: [[Introduction to Twitter Bootstrap]]**
 * **Lecture 26: [[The Bootstrap Grid System]]**
+
+[Back to top](#start)
