@@ -49,3 +49,6 @@ Started June 8, 2017
 * **Lecture 16: [[Style Placement]]**
 * **Lecture 17: [[Conflict Resolution]]**
 * **Lecture 18: [[Styling Text]]**
+
+#### The Box Model and Layout
+* **Lecture 19: [[The Box Model]]
