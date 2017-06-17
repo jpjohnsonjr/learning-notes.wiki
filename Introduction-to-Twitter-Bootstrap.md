@@ -19,3 +19,4 @@ This convention will allow gradual customization of a bootstrap stylesheet:
     <link rel="stylesheet" href="css/styles.css">
 
 Having the custom stylesheet declared after will cause anything in the custom file to override what's in the bootstrap file, but use the bootstrap file as default. 
+
