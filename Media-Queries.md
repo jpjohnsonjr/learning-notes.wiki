@@ -27,6 +27,10 @@ Also common is `or` which is indicated by a comma, e.g.:
 
     @media (max-width: 767px) , (min-width: 992px) {...}
 
+Common approach: Start with base styles that apply across the board, then apply based on screen size. Be careful not to overlap range boundaries. For example:
 
- 
+    @media (min-width: 1200px) {...}
+    @media (min-width: 992px) and (max-width: 1199px) {...}
+
+Creating the max as 1200 in the second query would cause conflict; both styles would always apply. 
 
