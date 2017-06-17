@@ -20,7 +20,7 @@ The most common layout in responsive design is a 12-column grid responsive layou
 * 4 col = 33.33%
 * 6 col = 50%
 
-
+Allows also nested layout.
 
 
 
