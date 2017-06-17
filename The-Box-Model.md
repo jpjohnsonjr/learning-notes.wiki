@@ -26,3 +26,6 @@ Usage:
 Usage
 `border: 8px solid black;` -- Parameters are `[thickness]``[texture]``[color]`.
 
+---
+### `border-box`
+This is a sizing model that was introduced in CSS3 to make it easier to calculate the width of box content. It assigns the total width of a content box to include `border` and `padding`, measured in pixels.
