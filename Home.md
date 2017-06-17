@@ -3,8 +3,8 @@
 Notes from Coursera Johns Hopkins Course
 
 ## Contents
-* [#books]
-* [#Week1]
+* [Recommended Books](#books)
+* [Week 1](#Week1)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
