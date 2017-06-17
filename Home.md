@@ -53,3 +53,4 @@ Started June 8, 2017
 #### The Box Model and Layout
 * **Lecture 19: [[The Box Model]]**
 * **Lecture 20: [[The Background Property]]**
+* **Lecture 21: [[Positioning Elements by Floating]]**
