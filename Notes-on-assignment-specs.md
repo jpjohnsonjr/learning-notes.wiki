@@ -2,7 +2,7 @@ Here is what you will need to complete the assignment:
 
 1. **DONE:** Create a GitHub.com account and a [repository](https://github.com/jpjohnsonjr/coursera-assignments). 
 
-2. (If you haven't already) Follow the Development Setup Video (beginning of Module 1) instructions on how to create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., GitHub.io domain name. You will need to provide that URL for your peer review.
+2. **DONE:** Follow the Development Setup Video (beginning of Module 1) instructions on how to create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., [GitHub.io domain name](https://jpjohnsonjr.github.io/coursera-assignments/). 
 
 3. Create a folder in your repository that will serve as a container folder for your solution to this assignment. You can call it whatever you want. For example, `module2-solution` or `mod2_solution`, etc. Create an `index.html` file inside the solution container folder, e.g., `module2-solution/index.html`.
 
