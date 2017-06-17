@@ -25,13 +25,8 @@ Started June 8, 2017
 
 * [[Cascading Style Sheets Basics: Lectures 11 to 15]]
 * [[CSS Rules Conflict Resolution and Text Styling: Lectures 16 to 18]]
+* [[The Box Model and Layout: Lectures 19 to 22]]
 
-
-#### The Box Model and Layout
-* **Lecture 19: [[The Box Model]]**
-* **Lecture 20: [[The Background Property]]**
-* **Lecture 21: [[Positioning Elements by Floating]]**
-* **Lecture 22: [[Relative and Absolute Element Positioning]]**
 
 #### Introduction to Responsive Design
 * **Lecture 23: [[Media Queries]]**
