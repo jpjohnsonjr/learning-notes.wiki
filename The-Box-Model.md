@@ -32,6 +32,14 @@ This is a sizing model that was introduced in CSS3 to make it easier to calculat
 
 _Box-sizing is not inherited by default._ In order to get it to inherit, use the `*` selector; means select every element. This is called "CSS resetting".
 
+---
+### `overflow`
+What to do if the content goes outside of the box:
+
+* **Visible** - Allows it to be visible
+* **Hidden** - Clips off where the box ends.
+* **Auto** - Insert scroll bars wherever needed.
+
 ## Cumulative margins
 
 Margins that are left-to-right (neighboring) are cumulative. So, if element on the left has margin of 30px, element on the right 20px, will have a total margin between them of 50 px.
