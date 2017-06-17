@@ -22,6 +22,8 @@ See especially:
 * [HTML and CSS: Design and Build Websites](https://www.amazon.com/HTML-CSS-Design-Build-Websites/dp/1118008189) by John Duckett (Instructor's top pick for HTML / CSS)
 * [JavaScript and JQuery: Interactive Front-End Web Development](https://www.amazon.com/JavaScript-JQuery-Interactive-Front-End-Development/dp/1118531647) by John Duckett (Instructor's top pick for Javascript)
 
+[Back to top](#start)
+
 <a name="Week1"></a>
 ## Week 1
 Started May 31, 2017
@@ -38,6 +40,7 @@ Started May 31, 2017
 * [[GitHub and BrowserSync]]
 * **Resources for Asking Questions:** [stackoverflow.com](http://stackoverflow.com), [jsfiddle.net](https://jsfiddle.net), [codepen.io](http://codepen.io), css-tricks.com(http://css-tricks.com)
 
+[Back to top](#start)
 
 #### HTML Basics
 * **Lecture 1: What is HTML?** Includes a discussion of [[Technologies That Drive the Web]]
