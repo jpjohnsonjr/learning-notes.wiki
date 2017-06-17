@@ -31,9 +31,23 @@ Started May 31, 2017
 
 <a name="html5"></a>
 ### Module 1: Introduction to HTML5
-* [[Development Environment Set-up]]
-* [[HTML Basics: Lectures 1 to 5]]
-* [[Essential HTML5 Tags: Lectures 6 to 10]]
+#### Development Environment Set-up
+* **Tools:** Get GitHub account, Google Chrome, Sublime Text 3 code editor, Git, BrowserSync, and NodeJS
+* **MacOS Set-up:** Prepare Mac with tools
+* [[GitHub and BrowserSync]]
+* **Resources for Asking Questions:** [stackoverflow.com](http://stackoverflow.com), [jsfiddle.net](https://jsfiddle.net), [codepen.io](http://codepen.io), css-tricks.com(http://css-tricks.com)
+#### HTML Basics
+* **Lecture 1: What is HTML?** Includes a discussion of [[Technologies That Drive the Web]]
+* **Lecture 2: Relevant History of HTML:** Includes a discussion of [[web standards organizations|Web Standards Organizations]]
+* **Lecture 3: Anatomy of an HTML Tag:** Includes a discussion of tags that have no closing, attributes, spacing rules in tags, self-closing tags
+* **Lecture 4: [[Basic HTML Document Structure]]**
+* **Lecture 5: [[HTML Content Models]]**
+#### Essential HTML5 Tags: Lectures 6 to 10
+* **Lecture 6: Heading Elements (and some new HTML5 semantic comments):** Includes discussion of [[Semantic HTML Elements]]
+* **Lecture 7: Lists** 
+* **Lecture 8: HTML Character Entity References:** Discussion of how to [["escape" characters|Characters to Escape]] that are usually used in the syntax of HTML.
+* **Lecture 9: Creating Links:** Internal links, titles for links, linking `<div>` tags, idea that an `<a>` tag is both a flow element and a phrasing element
+* **Lecture 10: Displaying Images:** Using `<height>` and `<width>` attributes, accessing Chrome Developer Tools (`option-command-i` on a mac)
 
 <a name="Week2"></a>
 ## Week 2
