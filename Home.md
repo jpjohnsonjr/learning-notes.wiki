@@ -17,13 +17,9 @@ Started May 31, 2017
 * [Course FAQs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/FAQ.md)
 
 ### Module 1: Introduction to HTML5
-#### [[Development Environment Set-up]]
-#### HTML Basics 
-* **Lecture 1: What is HTML?** Includes a discussion of [[Technologies That Drive the Web]]
-* **Lecture 2: Relevant History of HTML:** Includes a discussion of [[web standards organizations|Web Standards Organizations]]
-* **Lecture 3: Anatomy of an HTML Tag:** Includes a discussion of tags that have no closing, attributes, spacing rules in tags, self-closing tags
-* **Lecture 4: [[Basic HTML Document Structure]]**
-* **Lecture 5: [[HTML Content Models]]**
+* [[Development Environment Set-up]]
+* [[HTML Basics - Lectures 1-5]] 
+
 
 #### Essential HTML5 Tags
 * **Lecture 6: Heading Elements (and some new HTML5 semantic comments):** Includes discussion of [[Semantic HTML Elements]]
