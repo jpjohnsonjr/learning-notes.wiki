@@ -1,7 +1,7 @@
 # HTML, CSS, and Javascript Course Notes
 Notes from Coursera Johns Hopkins Course
 
-[[## Recommended Books]]
+
 
 
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -61,3 +61,4 @@ Started June 8, 2017
 
 #### Introduction to Responsive Design
 * **Lecture 23: [[Media Queries]]**
+* **Lecture 24: [[Responsive Design]]**
