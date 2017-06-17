@@ -55,3 +55,6 @@ Started June 8, 2017
 * **Lecture 20: [[The Background Property]]**
 * **Lecture 21: [[Positioning Elements by Floating]]**
 * **Lecture 22: [[Relative and Absolute Element Positioning]]**
+
+#### Introduction to Responsive Design
+* **Lecture 23: [[Media Queries]]**
