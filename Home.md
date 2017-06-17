@@ -13,6 +13,7 @@ Notes from Coursera Johns Hopkins Course
     * [CSS Rules Conflict Resolution and Text Styling](#conflicts)
     * [The Box Model and Layout](#boxmodel)
     * [Introduction to Responsive Design](#responsive)
+    * [Introduction to Twitter Bootstrap](#twitter)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
