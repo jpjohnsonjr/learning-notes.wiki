@@ -24,12 +24,8 @@ Started June 8, 2017
 ### Module 2: Introduction to CSS3
 
 * [[Cascading Style Sheets Basics: Lectures 11 to 15]]
+* [[CSS Rules Conflict Resolution and Text Styling: Lectures 16 to 18]]
 
-
-#### CSS Rules Conflict Resolution and Text Styling
-* **Lecture 16: [[Style Placement]]**
-* **Lecture 17: [[Conflict Resolution]]**
-* **Lecture 18: [[Styling Text]]**
 
 #### The Box Model and Layout
 * **Lecture 19: [[The Box Model]]**
