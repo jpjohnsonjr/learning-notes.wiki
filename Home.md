@@ -8,7 +8,7 @@ Notes from Coursera Johns Hopkins Course
   * [Resources](#resources)
   * [Module 1: Introduction to HTML5](#html5)
 * [Week 2](#Week2)
-  * [Intro to CSS3](#css3)
+  * [Module 2: Intro to CSS3](#css3)
     * [CSS Basics](#cssbasics)
     * [CSS Rules Conflict Resolution and Text Styling](#conflicts)
     * [The Box Model and Layout](#boxmodel)
