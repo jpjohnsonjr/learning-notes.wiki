@@ -34,3 +34,7 @@ Common approach: Start with base styles that apply across the board, then apply 
 
 Creating the max as 1200 in the second query would cause conflict; both styles would always apply. 
 
+### Typical conventions
+
+* "Large Devices" typically anything at least 1200px wide.
+* To measure screen size on mac, use `command` `option` `i`, which will call up Chrome developer tool. Pixel size can be found in the upper right corner; measures dynamically as screen is re-sized. 
