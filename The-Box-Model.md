@@ -40,6 +40,8 @@ What to do if the content goes outside of the box:
 * **Hidden** - Clips off where the box ends.
 * **Auto** - Insert scroll bars wherever needed.
 
+Scrolling areas inside of scrolling areas is not preferred.
+
 ## Cumulative margins
 
 Margins that are left-to-right (neighboring) are cumulative. So, if element on the left has margin of 30px, element on the right 20px, will have a total margin between them of 50 px.
