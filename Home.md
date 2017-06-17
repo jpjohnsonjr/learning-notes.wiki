@@ -10,7 +10,8 @@ See especially:
 * [HTML and CSS: Design and Build Websites](https://www.amazon.com/HTML-CSS-Design-Build-Websites/dp/1118008189) by John Duckett (Instructor's top pick for HTML / CSS)
 * [JavaScript and JQuery: Interactive Front-End Web Development](https://www.amazon.com/JavaScript-JQuery-Interactive-Front-End-Development/dp/1118531647) by John Duckett (Instructor's top pick for Javascript)
 
-<a name="Week1">## Week 1</a>
+<a name="Week1"></a>
+## Week 1
 Started May 31, 2017
 
 ### Resources
