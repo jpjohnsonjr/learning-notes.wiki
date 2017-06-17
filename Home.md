@@ -1,6 +1,9 @@
 # HTML, CSS, and Javascript Course Notes
 Notes from Coursera Johns Hopkins Course
 
+
+
+
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
 See especially:
 * [Web Design with HTML, CSS, JavaScript and jQuery Set](https://www.amazon.com/Web-Design-HTML-JavaScript-jQuery/dp/****1118907442) by Jon Duckett (Instructor's top pick)
@@ -18,12 +21,30 @@ Started May 31, 2017
 * [[HTML Basics: Lectures 1 to 5]]
 * [[Essential HTML5 Tags: Lectures 6 to 10]]
 
+
 ## Week 2
 Started June 8, 2017
 
 ### Module 2: Introduction to CSS3
 
-* [[Cascading Style Sheets Basics: Lectures 11 to 15]]
-* [[CSS Rules Conflict Resolution and Text Styling: Lectures 16 to 18]]
-* [[The Box Model and Layout: Lectures 19 to 22]]
-* [[Introduction to Responsive Design: Lectures 23 to 24]]
+#### Cascading Style Sheets Basics
+* **Lecture 11: Power of CSS:** "Structure alone is not enough; see [CSS Zen Garden: The Beauty of CSS Design](www.csszengarden.com)
+* **Lecture 12: [[Anatomy of a CSS Rule]]** 
+* **Lecture 13: [[Element, Class, and ID Selectors]]**
+* **Lecture 14: [[Combining Selectors]]**
+* **Lecture 15: [[Pseudo-Class Selectors]]**
+
+#### CSS Rules Conflict Resolution and Text Styling
+* **Lecture 16: [[Style Placement]]**
+* **Lecture 17: [[Conflict Resolution]]**
+* **Lecture 18: [[Styling Text]]**
+
+#### The Box Model and Layout
+* **Lecture 19: [[The Box Model]]**
+* **Lecture 20: [[The Background Property]]**
+* **Lecture 21: [[Positioning Elements by Floating]]**
+* **Lecture 22: [[Relative and Absolute Element Positioning]]**
+
+#### Introduction to Responsive Design
+* **Lecture 23: [[Media Queries]]**
+* **Lecture 24: [[Responsive Design]]**
