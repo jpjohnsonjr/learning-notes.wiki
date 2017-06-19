@@ -15,6 +15,8 @@ Notes from Coursera Johns Hopkins Course
     * [Introduction to Responsive Design](#responsive)
     * [Introduction to Twitter Bootstrap](#twitter)
    * [Module 2 Assignment](#mod2assignment) 
+* [Week 3](#Week3)
+   * [Module 3:
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -114,3 +116,15 @@ Started June 8, 2017
    * [[Notes on assignment specs]]
 
 [Back to top](#start)
+
+<a name="Week3"></a>
+## Week 3
+Started June 18, 2017
+
+<a name="restaurantsite"></a>
+### Module 3: Coding the Static Restaurant Site
+
+<a name="clientvisit"></a>
+#### Visit with the Client & Setup Overview
+
+
