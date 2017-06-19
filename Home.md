@@ -16,7 +16,7 @@ Notes from Coursera Johns Hopkins Course
     * [Introduction to Twitter Bootstrap](#twitter)
    * [Module 2 Assignment](#mod2assignment) 
 * [Week 3](#Week3)
-   * [Module 3:
+   * [Module 3: Coding the Static Restaurant Site](#restaurantsite)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
