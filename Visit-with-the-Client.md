@@ -7,4 +7,6 @@
 * Limit number of (free) revisions UPFRONT
 * Google "web development client questionnaire"
 * Involve others if needed
+* Get an idea of what the client has right now
+
 
