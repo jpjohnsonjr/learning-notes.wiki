@@ -17,6 +17,8 @@ Notes from Coursera Johns Hopkins Course
    * [Module 2 Assignment](#mod2assignment) 
 * [Week 3](#Week3)
    * [Module 3: Coding the Static Restaurant Site](#restaurantsite)
+    * [Visit with the Client and Setup Overview](#clientvisit)
+
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -126,5 +128,6 @@ Started June 18, 2017
 
 <a name="clientvisit"></a>
 #### Visit with the Client & Setup Overview
+* **Lecture 27: [[Visit with the Client]]**
 
 
