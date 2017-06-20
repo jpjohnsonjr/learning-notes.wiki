@@ -129,5 +129,6 @@ Started June 18, 2017
 <a name="clientvisit"></a>
 #### Visit with the Client & Setup Overview
 * **Lecture 27: [[Visit with the Client]]**
+* **Lecture 28: [[Design Overview]]**
 
 
