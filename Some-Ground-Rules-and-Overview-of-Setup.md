@@ -18,7 +18,8 @@ Findable at [Google Fonts](https://www.google.com/fonts)
 
 Can link fonts directly to a webpage fro Google through syntax such as this:
 
-    <link href="https://fonts.googleapis.com/css?family=Oxygen:400,300,700" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Oxygen:400,300,700" 
+    rel="stylesheet" type="text/css">
 
 
 
