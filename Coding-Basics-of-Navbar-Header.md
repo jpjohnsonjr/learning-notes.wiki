@@ -39,6 +39,7 @@ Small logo does not need to be resized for responsiveness.
 
 In order to float left, Bootstrap uses a class called "pull-left". Need to style for font and to get rid of default underlining on link by using `text-decoration: none;`.
 
+In Bootstrap, adding class `visible-md` will make it only visible when the screen size is medium, similarly for lg, sm, xs.
 
 ## Tips and Tricks
 
