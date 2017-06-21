@@ -20,7 +20,7 @@ Uses `container` class instead of `container-fluid` class because there is not t
 
 `<navbar-header>` groups brand and toggle for better mobile display. 
 
-Inserting image inside of <a href="index.html" class=""> will make the logo clickable so that clicking on it always brings you back to the front page. Note that rather than linking to the icon directly, the header refers to a CSS ID, `#logo-img`. Then, this is placed in the CSS:
+Inserting image inside of `<a href="index.html" class="">` will make the logo clickable so that clicking on it always brings you back to the front page. Note that rather than linking to the icon directly, the header refers to a CSS ID, `#logo-img`. Then, this is placed in the CSS:
 
     #logo-img {
       background: url('../images/restaurant-logo_large.png') no-repeat;
