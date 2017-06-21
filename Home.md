@@ -18,6 +18,7 @@ Notes from Coursera Johns Hopkins Course
 * [Week 3](#Week3)
    * [Module 3: Coding the Static Restaurant Site](#restaurantsite)
     * [Visit with the Client and Setup Overview](#clientvisit)
+    * [Coding the Navigation Bar of the Site](#navbar)
 
 
 <a name="books"></a>
@@ -131,4 +132,7 @@ Started June 18, 2017
 * **Lecture 27: [[Visit with the Client]]**
 * **Lecture 28: [[Design Overview]]**
 * **Lecture 29: [[Some Ground Rules and Overview of Setup]]**
+
+<a name="navbar"></a>
+#### Coding the Navigation Bar of the Site
 * **Lecture 30: [[Coding Basics of Navbar Header]]**
