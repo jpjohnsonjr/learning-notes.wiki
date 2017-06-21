@@ -35,7 +35,9 @@ Inserting image inside of <a href="index.html" class=""> will make the logo clic
 
 Wrapper to put any branding / logo in.
 
+Small logo does not need to be resized for responsiveness.
 
+In order to float left, Bootstrap uses a class called "pull-left". Need to style for font and to get rid of default underlining.
 
 
 ## Tips and Tricks
@@ -43,4 +45,6 @@ Wrapper to put any branding / logo in.
 New browser-sync command to learn: Sync not only folders, but also folders inside that folder:
 
     browser-sync start --server --directory --files "**/*"
+
+Need to also create a page / notes for [[installing fonts from Google]].
 
