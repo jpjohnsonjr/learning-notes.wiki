@@ -29,7 +29,11 @@ Inserting image inside of <a href="index.html" class=""> will make the logo clic
       margin: 10px 15px 10px 0;
     }
 
+## Bootstrap-specific elements
 
+    <div class="navbar-brand">
+
+Wrapper to put any branding / logo in.
 
 
 
