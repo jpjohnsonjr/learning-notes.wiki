@@ -1,13 +1,9 @@
-## About
-
-New browser-sync command to learn: Sync not only folders, but also folders inside that folder:
-
-    browser-sync start --server --directory --files "**/*"
+## About the `<header>` element
 
 `<header>` is a semantic HTML5 element. Example of parts:
 
     <header>
-      <nav id="header-nav" class="navbar navbar-default">
+      <nav id="header-nav" class="navbar navbar-default"> 
         <div class="container">
           <div class="navbar-header">
             <a href="index.html" class="">
@@ -21,4 +17,26 @@ New browser-sync command to learn: Sync not only folders, but also folders insid
 Two classes provided by Bootstrap: `navbar` and `navbar-default`. This is typical of Bootstrap: `navbar` is a "base class";  `navbar-default` is a subclass that shares some properties of the navbar.
 
 Uses `container` class instead of `container-fluid` class because there is not that much in the content; not enough to stretch across the whole site. Note also that the container is inside the nav element so that the nav bar can be colored to stretch across the screen and content in it can be more constrained. 
+
+`<navbar-header>` groups brand and toggle for better mobile display. 
+
+Inserting image inside of <a href="index.html" class=""> will make the logo clickable so that clicking on it always brings you back to the front page. Note that rather than linking to the icon directly, the header refers to a CSS ID, `#logo-img`. Then, this is placed in the CSS:
+
+    #logo-img {
+      background: url('../images/restaurant-logo_large.png') no-repeat;
+      width: 150px;
+      height: 150px;
+      margin: 10px 15px 10px 0;
+    }
+
+
+
+
+
+
+## Tips and Tricks
+
+New browser-sync command to learn: Sync not only folders, but also folders inside that folder:
+
+    browser-sync start --server --directory --files "**/*"
 
