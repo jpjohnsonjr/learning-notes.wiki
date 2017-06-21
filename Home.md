@@ -131,4 +131,4 @@ Started June 18, 2017
 * **Lecture 27: [[Visit with the Client]]**
 * **Lecture 28: [[Design Overview]]**
 * **Lecture 29: [[Some Ground Rules and Overview of Setup]]**
-
+* **Lecture 30: [[Coding Basics of Navbar Header]]
