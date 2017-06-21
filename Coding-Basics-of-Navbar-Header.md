@@ -37,7 +37,7 @@ Wrapper to put any branding / logo in.
 
 Small logo does not need to be resized for responsiveness.
 
-In order to float left, Bootstrap uses a class called "pull-left". Need to style for font and to get rid of default underlining.
+In order to float left, Bootstrap uses a class called "pull-left". Need to style for font and to get rid of default underlining on link by using `text-decoration: none;`.
 
 
 ## Tips and Tricks
