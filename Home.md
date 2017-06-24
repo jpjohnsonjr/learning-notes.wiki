@@ -17,9 +17,9 @@ Notes from Coursera Johns Hopkins Course
    * [Module 2 Assignment](#mod2assignment) 
 * [Week 3](#Week3)
    * [Module 3: Coding the Static Restaurant Site](#restaurantsite)
-    * [Visit with the Client and Setup Overview](#clientvisit)
-    * [Coding the Navigation Bar of the Site](#navbar)
-    * [Coding the Homepage and the Footer](#homefooter)
+     * [Visit with the Client and Setup Overview](#clientvisit)
+     * [Coding the Navigation Bar of the Site](#navbar)
+     * [Coding the Homepage and the Footer](#homefooter)
 
 
 <a name="books"></a>
