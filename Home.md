@@ -138,3 +138,4 @@ Started June 18, 2017
 * **Lecture 30: [[Coding Basics of Navbar Header]]**
 * **Lecture 31: [[Coding Button for Future Collapsible Nav Menu]]**
 * **Lecture 32: [[Coding Nav Menu Buttons]]**
+* **Lecture 33: [[Fixing Navbar Layout, Text, and Dropdown Menus]]**
