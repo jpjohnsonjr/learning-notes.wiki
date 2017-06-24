@@ -15,3 +15,6 @@ This last difference looks like this in code:
       width: 50%;
     }
 
+Meaning: In the panel footer, element `<section>`, child `<hr>`, make the width 50%.
+
+
