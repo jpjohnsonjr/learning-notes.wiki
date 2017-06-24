@@ -16,3 +16,5 @@ You can use the symbol under the tilda to reference code like this: `<a href>`.
     <h1>
       <span></span>
     </h1>
+
+If you have page already, and you know the name, you just put double brackets like [[home]]. If you don't have a page for it yet, you can still put double brackets [[like this]] and then automatically create it.
