@@ -144,4 +144,6 @@ Started June 18, 2017
 <a name="homefooter"></a>
 #### Coding the Homepage and the Footer
 * **Lecture 34: [[Coding the Jumbotron]]**
+* **Lecture 35: [[Coding Navigation Tiles]]**
+
 
