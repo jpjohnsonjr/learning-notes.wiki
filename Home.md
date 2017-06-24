@@ -19,6 +19,7 @@ Notes from Coursera Johns Hopkins Course
    * [Module 3: Coding the Static Restaurant Site](#restaurantsite)
     * [Visit with the Client and Setup Overview](#clientvisit)
     * [Coding the Navigation Bar of the Site](#navbar)
+    * [Coding the Homepage and the Footer](#homefooter)
 
 
 <a name="books"></a>
@@ -139,3 +140,8 @@ Started June 18, 2017
 * **Lecture 31: [[Coding Button for Future Collapsible Nav Menu]]**
 * **Lecture 32: [[Coding Nav Menu Buttons]]**
 * **Lecture 33: [[Fixing Navbar Layout, Text, and Dropdown Menus]]**
+
+<a name="homefooter"></a>
+#### Coding the Homepage and the Footer
+* **Lecture 34: [[Coding the Jumbotron]]**
+
