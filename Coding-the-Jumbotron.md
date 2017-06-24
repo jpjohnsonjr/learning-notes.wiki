@@ -14,7 +14,8 @@ Bootstrap contains also class `jumbotron`, i.e.:
 
 Loads image responsively. But can't stretch and contract the image when it is sized that way, which is a challenge when the image is small. The solution in Bootstrap is something like this:
 
-    <img src="images/jumbotron_768.jpg" alt="Picture of restaurant" class="img-responsive visible-xs">
+    <img src="images/jumbotron_768.jpg" alt="Picture of restaurant" 
+     class="img-responsive visible-xs">
 
 Meaning:
 
