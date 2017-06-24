@@ -31,6 +31,11 @@ For larger images, will use a background image. Method, for example, for large d
         height: 675 px;
         box-shadow: 0 0 50px #3F0C1F
         border: 2px solid #3F0C1F
+        }
+      }
+
+
+
 
 
 
