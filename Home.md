@@ -145,5 +145,6 @@ Started June 18, 2017
 #### Coding the Homepage and the Footer
 * **Lecture 34: [[Coding the Jumbotron]]**
 * **Lecture 35: [[Coding Navigation Tiles]]**
+* **Lecture 36: [[Coding the Footer]]**
 
 
