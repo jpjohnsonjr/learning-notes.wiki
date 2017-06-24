@@ -10,6 +10,16 @@ These are some lines of code found in the _Lecture 32 after_ folder:
 * Also includes a `<br>` with a class that makes it go away when it is extra small.
 * Using `<a href="tel: ...">` will cause the number to activate if selected. Hides when extra small because it will appear in another location. 
 
+## Styling the collapsible button
+
+These are things that were done with it:
+
+* Borders
+* Adjusting yellow line by adding `clear` property
+* Adjusting font size for smaller screen by applying a negative margin
+
+
+
 
 
 
