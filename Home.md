@@ -137,3 +137,4 @@ Started June 18, 2017
 #### Coding the Navigation Bar of the Site
 * **Lecture 30: [[Coding Basics of Navbar Header]]**
 * **Lecture 31: [[Coding Button for Future Collapsible Nav Menu]]**
+* **Lecture 32: [[Coding Nav Menu Buttons]]**
