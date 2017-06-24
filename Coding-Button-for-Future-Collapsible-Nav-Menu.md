@@ -20,6 +20,7 @@ Here's a breakdown of some of the elements above.
 * The `data-` attributes are HTML API attributes that allow JavaScript plugins or JavaScript code in general to get at these attributes in a standardized way. 
 * The `aria-expanded="false"` attribute is for screen readers.
 * The `<span class="sr-only">Toggle navigation</span>` element and content indicates that this content will only be visible to screen readers. It will not show up on the screen.
+* The `"#colapsable-nav"` ID refers to an ID made up by the developer to indicate a section that will populate the collapsible navigation.
 
 
 
