@@ -20,7 +20,7 @@ Notes from Coursera Johns Hopkins Course
      * [Visit with the Client and Setup Overview](#clientvisit)
      * [Coding the Navigation Bar of the Site](#navbar)
      * [Coding the Homepage and the Footer](#homefooter)
-
+     * [Coding the Restaurant Menu Pages](#menupages)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -147,4 +147,6 @@ Started June 18, 2017
 * **Lecture 35: [[Coding Navigation Tiles]]**
 * **Lecture 36: [[Coding the Footer]]**
 
-
+<a name="menupages"></a>
+#### Coding the Restaurant Menu Pages
+* **Lecture 37: [[Coding the Menu Categories Page]]**
