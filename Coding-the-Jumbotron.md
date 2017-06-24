@@ -23,6 +23,16 @@ Meaning:
 * Assign alt text "Picture of restaurant"
 * Assign class `img-resopnsive` which is designed to scale the image at small sizes, but only do so when the screen size is extra small, via class `visible-xs`.
 
+For larger images, will use a background image. Method, for example, for large devices:
+
+    @media (min-width: 1200px) {
+      .jumbotron {
+        background: url('../images/jumbotron_1200.jpg') no-repeat;
+        height: 675 px;
+        box-shadow: 0 0 50px #3F0C1F
+        border: 2px solid #3F0C1F
+
+
 
 
 
