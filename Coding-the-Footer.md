@@ -7,7 +7,7 @@ New in this section:
 ## For smaller screen sizes
 
 * Uses `<hr>` for horizontal rule and assigns a `visible-xs` class to it so that it only appears when the screen size is extra small.
-* Styles the `<hr>` tag so that when it is a child of a `<section>` it styles a bit different, like so:
+* Styles the `<hr>` tag so that when it is a child of a `<section>` it styles a bit different, like so: 
 
     .panel-footer section hr {
       width: 50%;
