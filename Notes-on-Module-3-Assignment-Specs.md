@@ -5,7 +5,7 @@
 
 2. **DONE:** Create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., GitHub.io domain name.
 
-3. **DONE -- Called 'mod3solution'.** Create a folder in your repository that will serve as a container folder for your solution to this assignment. 
+3. **DONE - Called 'mod3solution'.** Create a folder in your repository that will serve as a container folder for your solution to this assignment. 
 
 4. _The implementation of the page should follow the mockup illustrations shown on the [Module 3 Coding Assignment Page](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md). Should be just 1 responsive page and should include:_
 
@@ -13,18 +13,21 @@
 * _Mobile_
 * _Mobile with mobile menu dropdown shown._
 
-5. Your page must include a CSS file. No inline styles allowed. Your CSS file should be placed into a `css` folder under the solution container folder, e.g., `module3-solution/css`.
+5. **Copied existing file from Lecture25 folder and created a back-up:** Your page must include a CSS file. No inline styles allowed. Your CSS file should be placed into a `css` folder under the solution container folder, e.g., `module3-solution/css`.
 
-6. For this assignment, you are to use Twitter Bootstrap CSS Framework as much as possible. I suggest you start with copying the starter bootstrap files and folders we discussed in Lecture 25 part 2. If you've cloned/downloaded the code example repository, it should be in the `examples/Lecture25` folder. Copy the contents of `examples/Lecture25` to your solution container folder (e.g., `module3-solution`) as a starting point..
+6. **Copied**: For this assignment, you are to use Twitter Bootstrap CSS Framework as much as possible. I suggest you start with copying the starter bootstrap files and folders we discussed in Lecture 25 part 2. If you've cloned/downloaded the code example repository, it should be in the `examples/Lecture25` folder. Copy the contents of `examples/Lecture25` to your solution container folder (e.g., `module3-solution`) as a starting point..
 
-7. Since we are using Bootstrap for this assignment, instead of specifying pixel ranges, I will define our desktop, tablet, and mobile views in terms of Bootstrap CSS class prefixes, i.e., `md`, `sm`, and `xs`.
+7. **NOTED:** Since we are using Bootstrap for this assignment, instead of specifying pixel ranges, I will define our desktop, tablet, and mobile views in terms of Bootstrap CSS class prefixes, i.e., `md`, `sm`, and `xs`.
   * Desktop mockup illustration should correspond to Bootstrap `md`-based classes
   * Tablet mockup illustration should correspond to Bootstrap `sm`-based classes
   * Mobile mockup illustration should correspond to Bootstrap `xs`-based classes
 
-8. Navbar: Create a navbar that scrolls away together with the page (the navbar should become invisible and is not fixed to the top when you scroll the page down). The navbar should have a company name (i.e., `navbar-brand` class) called "Food, LLC" that is aligned to the left side of the navbar. (*See* [http://getbootstrap.com/components/#navbar](http://getbootstrap.com/components/#navbar). *Make the browser window narrower to see the mobile menu button appear in the first example shown at the provided link.*)
+8. _Navbar: Create a navbar that scrolls away together with the page (the navbar should become invisible and is not fixed to the top when you scroll the page down)._ 
+
+* The navbar should have a company name (i.e., `navbar-brand` class) called "Food, LLC" that is aligned to the left side of the navbar. (*See* [http://getbootstrap.com/components/#navbar](http://getbootstrap.com/components/#navbar). 
+* *Make the browser window narrower to see the mobile menu button appear in the first example shown at the provided link.*)
 <br><br>
-For desktop and tablet view, the navbar should not contain anything else. No other buttons should be visible. (_Hint: use 'visible-xs' class._)
+* For desktop and tablet view, the navbar should not contain anything else. No other buttons should be visible. (_Hint: use 'visible-xs' class._)
 
 9. Navbar - Mobile View: Create a simple menu button (3 horizontal bars). When the user clicks that button, a dropdown menu should appear (as illustrated in Mobile Open Menu illustration below.) The dropdown menu should contain 3 items: Chicken, Beef, and Sushi.
 <br><br>
