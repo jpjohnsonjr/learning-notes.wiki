@@ -1,4 +1,5 @@
-# Module 3 Coding Assignment - **NOTES AND ANNOTATIONS**
+# Module 3 Coding Assignment
+## **NOTES AND ANNOTATIONS**
 
 1. **DONE:** Create a GitHub.com account and a repository.
 
