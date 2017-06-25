@@ -9,9 +9,9 @@
 
 4. _The implementation of the page should follow the mockup illustrations shown on the [Module 3 Coding Assignment Page](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md). Should be just 1 responsive page and should include:_
 
-* _Desktop and tablet (same)_
-* _Mobile_
-* _Mobile with mobile menu dropdown shown._
+    * _Desktop and tablet (same)_
+    * _Mobile_
+    * _Mobile with mobile menu dropdown shown._
 
 5. **Copied existing file from Lecture25 folder and created a back-up:** Your page must include a CSS file. No inline styles allowed. Your CSS file should be placed into a `css` folder under the solution container folder, e.g., `module3-solution/css`.
 
