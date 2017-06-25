@@ -7,7 +7,7 @@
 
 3. **DONE -- Called 'mod3solution'.** Create a folder in your repository that will serve as a container folder for your solution to this assignment. 
 
-_4. The implementation of the page should follow the mockup illustrations shown on the [Module 3 Coding Assignment Page](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md). Should be just 1 responsive page and should include:_
+4. _The implementation of the page should follow the mockup illustrations shown on the [Module 3 Coding Assignment Page](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md). Should be just 1 responsive page and should include:_
 
 * _Desktop and tablet (same)_
 * _Mobile_
