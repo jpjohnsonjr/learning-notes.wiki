@@ -1,8 +1,8 @@
 # Module 3 Coding Assignment - **NOTES AND ANNOTATIONS**
 
-1. **DONE** Create a GitHub.com account and a repository.
+1. **DONE:** Create a GitHub.com account and a repository.
 
-2. **DONE** Create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., GitHub.io domain name.
+2. **DONE:** Create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., GitHub.io domain name.
 
 3. Create a folder in your repository that will serve as a container folder for your solution to this assignment. You can call it whatever you want. For example, `module3-solution` or `mod3_solution`, etc. Create an `index.html` file inside the solution container folder, e.g., `module3-solution/index.html`.
 
