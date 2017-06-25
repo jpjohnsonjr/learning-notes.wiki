@@ -7,7 +7,11 @@
 
 3. **DONE -- Called 'mod3solution'.** Create a folder in your repository that will serve as a container folder for your solution to this assignment. 
 
-4. The implementation of the page you will be creating should follow the mockup illustrations shown below. You are provided 3 mockups: desktop and tablet (same), mobile, and mobile with mobile menu dropdown shown. Your implementation has to be JUST 1 page. In other words, you will be creating a single, responsive page.
+_4. The implementation of the page should follow the mockup illustrations shown on the [Module 3 Coding Assignment Page](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md). Should be just 1 responsive page and should include:_
+
+* _Desktop and tablet (same)_
+* _Mobile_
+* _Mobile with mobile menu dropdown shown._
 
 5. Your page must include a CSS file. No inline styles allowed. Your CSS file should be placed into a `css` folder under the solution container folder, e.g., `module3-solution/css`.
 
