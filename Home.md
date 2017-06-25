@@ -159,5 +159,5 @@ Started June 18, 2017
 
 * [Instructions and Review Criteria](https://www.coursera.org/learn/html-css-javascript-for-web-developers/peer/8VMXa/module-3-coding-assignment)
 * [Assignment Specs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md)
-  * [[Notes on Assignment Specs]]
+  * [[Notes on Module 3 Assignment Specs]]
 
