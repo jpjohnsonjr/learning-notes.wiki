@@ -11,3 +11,4 @@
 ## Menu Category Tiles
 
 * Use the `overflow: hidden;` to hide anything that is part of the picture that does not fit within the div. 
+* Getting hover box shadow: `box-shadow: 0 1px 5px 1px #cccccc;` 
