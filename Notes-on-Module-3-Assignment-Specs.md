@@ -5,7 +5,7 @@
 
 2. **DONE:** Create a repository and set it up such that you can host and view your finished web pages on GitHub Pages, i.e., GitHub.io domain name.
 
-3. Create a folder in your repository that will serve as a container folder for your solution to this assignment. You can call it whatever you want. For example, `module3-solution` or `mod3_solution`, etc. Create an `index.html` file inside the solution container folder, e.g., `module3-solution/index.html`.
+3. **DONE -- Called 'mod3solution'.** Create a folder in your repository that will serve as a container folder for your solution to this assignment. 
 
 4. The implementation of the page you will be creating should follow the mockup illustrations shown below. You are provided 3 mockups: desktop and tablet (same), mobile, and mobile with mobile menu dropdown shown. Your implementation has to be JUST 1 page. In other words, you will be creating a single, responsive page.
 
