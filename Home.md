@@ -151,3 +151,5 @@ Started June 18, 2017
 #### Coding the Restaurant Menu Pages
 * **Lecture 37: [[Coding the Menu Categories Page]]**
 * **Lecture 38: [[Coding the Single Menu Category Page]]**
+* **Lecture 39: [[Testing Mobile Version on a Real Phone]]**
+
