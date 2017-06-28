@@ -37,6 +37,9 @@ The ID `#header-nav` assigned to it and then in the CSS this code:
       border: 0; [no border]
     }
 
+
+
+
 `<navbar-header>` groups brand and toggle for better mobile display. 
 
 Inserting image inside of `<a href="index.html" class="">` will make the logo clickable so that clicking on it always brings you back to the front page. Note that rather than linking to the icon directly, the header refers to a CSS ID, `#logo-img`. Then, this is placed in the CSS:
