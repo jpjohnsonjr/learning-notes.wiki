@@ -1,3 +1,6 @@
+## Reference
+See course materials, Lecture30/after folder. 
+
 ## About the `<header>` element
 
 `<header>` is a semantic HTML5 element. Example of parts:
@@ -48,4 +51,10 @@ New browser-sync command to learn: Sync not only folders, but also folders insid
     browser-sync start --server --directory --files "**/*"
 
 Need to also create a page / notes for [[installing fonts from Google]].
+
+Don't forget also `<meta>` tag to make sure everything will appear full-scale on a mobile phone:
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
 
