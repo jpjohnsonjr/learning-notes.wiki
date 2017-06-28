@@ -5,21 +5,29 @@ See course materials, Lecture30/after folder.
 
 `<header>` is a semantic HTML5 element. Example of parts:
 
-    <header>
-      <nav id="header-nav" class="navbar navbar-default"> 
-        <div class="container">
-          <div class="navbar-header">
-            <a href="index.html" class="">
-              <div id="logo-img" alt="Logo image"></div>
-            </a>
+    <body>
+      <header>
+        <nav id="header-nav" class="navbar navbar-default"> 
+          <div class="container">
+            <div class="navbar-header">
+              <a href="index.html" class="">
+                <div id="logo-img" alt="Logo image"></div>
+              </a>
 
-        </div>
-      </nav>
+          </div>
+        </nav>
     </header>
 
 Two classes provided by Bootstrap: `navbar` and `navbar-default`. This is typical of Bootstrap: `navbar` is a "base class";  `navbar-default` is a subclass that shares some properties of the navbar.
 
-Uses `container` class instead of `container-fluid` class because there is not that much in the content; not enough to stretch across the whole site. Note also that the container is inside the nav element so that the nav bar can be colored to stretch across the screen and content in it can be more constrained. 
+Note that the `navbar` has rounded corners, if you look closely. 
+
+Uses `container` class instead of `container-fluid` class. Difference between the two:
+
+* The `container-fluid` class stretches all the way to the edges of the browser and has a bit of padding on both sides, about `15px`.
+* The `container` class changes width depending on the width of the browser. Will NOT stretch all the way to the sides. 
+
+ because there is not that much in the content; not enough to stretch across the whole site. Note also that the container is inside the nav element so that the nav bar can be colored to stretch across the screen and content in it can be more constrained. 
 
 `<navbar-header>` groups brand and toggle for better mobile display. 
 
