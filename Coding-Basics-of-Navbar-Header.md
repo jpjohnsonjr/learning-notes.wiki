@@ -16,7 +16,7 @@ See course materials, Lecture30/after folder.
 
           </div>
         </nav>
-    </header>
+      </header>
 
 Two classes provided by Bootstrap: `navbar` and `navbar-default`. This is typical of Bootstrap: `navbar` is a "base class";  `navbar-default` is a subclass that shares some properties of the navbar.
 
