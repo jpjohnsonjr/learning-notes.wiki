@@ -27,7 +27,15 @@ Uses `container` class instead of `container-fluid` class. Difference between th
 * The `container-fluid` class stretches all the way to the edges of the browser and has a bit of padding on both sides, about `15px`.
 * The `container` class changes width depending on the width of the browser. Will NOT stretch all the way to the sides. 
 
- because there is not that much in the content; not enough to stretch across the whole site. Note also that the container is inside the nav element so that the nav bar can be colored to stretch across the screen and content in it can be more constrained. 
+Note also that the container is inside the nav element so that the nav bar can be colored to stretch across the screen and content in it can be more constrained. 
+
+The ID `#header-nav` assigned to it and then in the CSS this code:
+
+    #header-nav {
+      background-color: [desired code];
+      border-radius: 0; [gets rid of rounded corners]
+      border: 0; [no border]
+    }
 
 `<navbar-header>` groups brand and toggle for better mobile display. 
 
