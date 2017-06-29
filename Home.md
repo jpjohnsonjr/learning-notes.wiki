@@ -22,6 +22,9 @@ Notes from Coursera Johns Hopkins Course
      * [Coding the Homepage and the Footer](#homefooter)
      * [Coding the Restaurant Menu Pages](#menupages) 
    * [Module 3 Assignment](#mod3assignment)
+* [Week 4](#Week4)
+   * [Module 4: Introduction to Javascript](#introjavascript)
+     * [Javascript Basics](#jsbasics)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -160,4 +163,17 @@ Started June 18, 2017
 * [Instructions and Review Criteria](https://www.coursera.org/learn/html-css-javascript-for-web-developers/peer/8VMXa/module-3-coding-assignment)
 * [Assignment Specs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md)
   * [[Notes on Module 3 Assignment Specs]]
+
+<a name="Week4"></a>
+## Week 4
+Started June 29, 2017
+
+<a name="introjavascript"></a>
+### Module 4: Introduction to Javascript
+
+<a name="jsbasics"></a>
+#### Javascript Basics
+
+* Lecture 40: [[Adjusting Development Environment for Javascript Development]]
+
 
