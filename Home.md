@@ -176,5 +176,7 @@ Started June 29, 2017
 
 * Lecture 40, Part 1: [[Adjusting Development Environment for Javascript Development]]
 * Lecture 40, Part 2: [[Where to Place Javascript]]
+* Lecture 41: [[Defining Variables, Function, and Scope]]
+
 
 
