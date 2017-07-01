@@ -174,6 +174,7 @@ Started June 29, 2017
 <a name="jsbasics"></a>
 #### Javascript Basics
 
-* Lecture 40: [[Adjusting Development Environment for Javascript Development]]
+* Lecture 40, Part 1: [[Adjusting Development Environment for Javascript Development]]
+* Lecture 40, Part 2: [[Where to Place Javascript]]
 
 
