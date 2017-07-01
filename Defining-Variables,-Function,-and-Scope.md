@@ -34,8 +34,8 @@ Example:
 Explanation:
 
 _1_ `function compare (x, y) {...}`  
-_2_ `var a = compare(4, 5);   
-_3_ `compare(4, "a");  
+_2_ `var a = compare(4, 5);`   
+_3_ `compare(4, "a");`  
 _4_ `compare();`  
 
 * In Line 1 above, function `compare` is defined with arguments `x` and `y`. 
