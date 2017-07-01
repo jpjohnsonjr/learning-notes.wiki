@@ -22,9 +22,23 @@ Note that a script tag always requires a closing tag, even if there is no body w
 
 Like an HTML file, a javascript file is executed sequentially.
 
-## Very basic example
+## Very basic example of declaring a variable
 
 **Javascript file:**
 
- 
+    var x "Hellow World"
+
+**HTML file:**
+
+    <head>
+      <meta charset="utf-8">
+      <script src="js/script.js"></script>
+      <script>
+      console.log(x);
+      </script>
+    </head>
+
+The `console.log` command will log whatever is in the parentheses in the console tab in the developer tools on most browsers. Javascript engine inside the browser is a "single-threaded engine," meaning it will execute completely without being interrupted by any other javascript from the outside.
+
+A `<script>` tag can also be included in the `<body>` tag. The effect is that it will be as if you are including it right in the exact part where it appears in the HTML page.
 
