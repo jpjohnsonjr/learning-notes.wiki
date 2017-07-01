@@ -43,3 +43,63 @@ _4_ `compare();`
 * In Line 3, executing the `compare` function but not storing the result anywhere. Perfectly legal. Also legal to pass `a` as a second argument rather than a number. May not make sense logically but is legal syntax.
 * Line 4 demonstrates another principle: The `compare` function may be called without any arguments at all and it is also perfectly legal.
 
+## Scope
+
+Two scopes: Global and Functional (a.k.a., lexical)
+
+Lexical in this case means it depends on where something is physically defined. In Javascript, functions signify a new scope rather than simply curly braces. 
+
+### Global Scope
+
+Characteristics:
+
+* Variables and functions defined here are available everywhere.
+
+### Function (a.k.a., lexical)
+
+Characteristics:
+
+* Variables and functions definied here are only available within this function.
+* functions can be defined within functions
+
+## Scope Chain
+
+Significance:
+
+* In Javascript, everything is exected in an _Execution Context_
+* Function invocation creates a new _Execution Context_
+* Each _Execution Context_ has:
+  * Its own _Variable Environment_
+  * Special `this` object (to be discussed in a later lecture)
+  * Gets reference to its _Outer Environment_, meaning the environment in which this particular function is defined
+* Global scope does not have an _Outer Environment_ because it's the most outer environment that there is
+
+How it works
+
+* Referenced (not definied) variables will be searched for in its current scope first.
+* If not found, the Outer Reference will be searched.
+* If not found the Outer Reference's Outer Reference will be searched, etc. 
+* This will keep going until the Global scope.
+* If not found in the Global scope, the variable is undefined.
+
+Variable `undefined` just means "not found."
+
+Take for example:
+
+    var x = 2;
+    A();
+
+* First line just defines variable `x` and assigns a value of `2`.
+* Second line executes function A. Function A, meanwhile, is defined in global scope as follows:
+
+    var x = 5;
+    B();
+
+Within function A, function B is called, and all it does is print out to console the value of `x`:
+
+    console.log(x);
+
+What will be printed to the console? `x=5`? or `x=2`? Will be `x = 2` from global scope because what actually matters is the outer reference. It does not matter where a particular function is executed. What matters for resolving scope of a variable is where it is physically defined. 
+
+    
+
