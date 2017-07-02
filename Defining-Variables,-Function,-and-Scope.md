@@ -114,9 +114,9 @@ The following can be found in the Lecture 41 Examples folder.
      7   b();
      8 }
      9
-    10 // function b () {
-    11 //   console.log("b: message = " + message();
-    12 // }
+    10 function b () {
+    11   console.log("b: message = " + message();
+    12 }
     13
     14 a();
 
@@ -126,8 +126,15 @@ The code block above:
 * It then "consoles the variable out" -- that is, makes it visible in the console
 * Defines a function and stores it in variable `a` with value `"inside a"`
 * Outputs `a` also to the console
+* Calls `b` also from inside `a` and defines it within the global scope. Does not define a message for `b`, but rather takes it from the global scope (i.e, takes it from the variable `message`).
 
 Notes
 
-In the console, typing `this` will show where the displayed variable is coming from.     
+In the console, typing `this` will show where the displayed variable is coming from. So, for the code block above, it will show:
+
+    global: message = "in global"      script.js:2
+    a: message = inside a              script.js:6
+    b: message = in global             script.js:11
+
+    
 
