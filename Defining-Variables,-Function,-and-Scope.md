@@ -108,17 +108,26 @@ The following can be found in the Lecture 41 Examples folder.
      1 var message = "in global";
      2 console.log("global: message =" + message);
      3 
-     4 // var a = function () {
-     5 //   var message = "inside a";
-     6 //   console.log("a: message = " + message);
-     7 //   b();
-     8 // }
+     4 var a = function () {
+     5   var message = "inside a";
+     6   console.log("a: message = " + message);
+     7   b();
+     8 }
      9
     10 // function b () {
     11 //   console.log("b: message = " + message();
     12 // }
     13
-    14 // a();
+    14 a();
 
-       
+The code block above:
+
+* Defines the variable `message` in the global scope and assigns it a value of string `"in global"`
+* It then "consoles the variable out" -- that is, makes it visible in the console
+* Defines a function and stores it in variable `a` with value `"inside a"`
+* Outputs `a` also to the console
+
+Notes
+
+In the console, typing `this` will show where the displayed variable is coming from.     
 
