@@ -101,5 +101,24 @@ Within function A, function B is called, and all it does is print out to console
 
 What will be printed to the console? `x=5`? or `x=2`? Will be `x = 2` from global scope because what actually matters is the outer reference. It does not matter where a particular function is executed. What matters for resolving scope of a variable is where it is physically defined. 
 
-    
+## Concrete Example
+
+The following can be found in the Lecture 41 Examples folder. 
+
+     1 var message = "in global";
+     2 console.log("global: message
+     3 
+     4 // var a = function () {
+     5 //   var message = "inside a"
+     6 //   console.log("a: message
+     7 //   b();
+     8 // }
+     9
+    10 // function b () {
+    11 //   console.log("b: message
+    12 // }
+    13
+    14 // a();
+
+       
 
