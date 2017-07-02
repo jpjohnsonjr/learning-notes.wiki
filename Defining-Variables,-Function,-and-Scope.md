@@ -106,16 +106,16 @@ What will be printed to the console? `x=5`? or `x=2`? Will be `x = 2` from globa
 The following can be found in the Lecture 41 Examples folder. 
 
      1 var message = "in global";
-     2 console.log("global: message
+     2 console.log("global: message =" + message);
      3 
      4 // var a = function () {
-     5 //   var message = "inside a"
-     6 //   console.log("a: message
+     5 //   var message = "inside a";
+     6 //   console.log("a: message = " + message);
      7 //   b();
      8 // }
      9
     10 // function b () {
-    11 //   console.log("b: message
+    11 //   console.log("b: message = " + message();
     12 // }
     13
     14 // a();
