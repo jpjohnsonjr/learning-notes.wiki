@@ -128,13 +128,35 @@ The code block above:
 * Outputs `a` also to the console
 * Calls `b` also from inside `a` and defines it within the global scope. Does not define a message for `b`, but rather takes it from the global scope (i.e, takes it from the variable `message`).
 
-Notes
-
 In the console, typing `this` will show where the displayed variable is coming from. So, for the code block above, it will show:
 
     global: message = "in global"      script.js:2
     a: message = inside a              script.js:6
     b: message = in global             script.js:11
 
-    
+ What if the block above were changed so that `function b` were defined within `function a`? That is, as follows: 
+
+     1 var message = "in global";
+     2 console.log("global: message =" + message);
+     3 
+     4 var a = function () {
+     5   var message = "inside a";
+     6   console.log("a: message = " + message);
+     7
+     8   function b () {
+     9     console.log("b: message = " + message();
+    10   }
+    11   
+    12   b();
+    13 }
+    14
+    15
+    16
+    17 a();
+
+This causes `b`'s outer reference scope to be `a`. Causes this output:
+
+    global: message = "in global"      script.js:2
+    a: message = inside a              script.js:6
+    b: message = inside a              script.js:9
 
