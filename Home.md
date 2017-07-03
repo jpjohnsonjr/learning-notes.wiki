@@ -25,6 +25,7 @@ Notes from Coursera Johns Hopkins Course
 * [Week 4](#Week4)
    * [Module 4: Introduction to Javascript](#introjavascript)
      * [Javascript Basics](#jsbasics)
+     * [Javascript Types and Common Language Constructs](#jsconstructs)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -178,5 +179,8 @@ Started June 29, 2017
 * Lecture 40, Part 2: [[Where to Place Javascript]]
 * Lecture 41: [[Defining Variables, Function, and Scope]]
 
+<a name="jsconstructs"></a>
+#### Javascript Types and Common Language Constructs
+* Lecture 42: [[Javascript Types]]
 
 
