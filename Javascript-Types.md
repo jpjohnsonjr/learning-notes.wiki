@@ -39,6 +39,33 @@ Represent a _single, immutable_ value. Meaning:
 * It's not an object 
 * Once it's set, it cannot be changed -- becomes read-only. Can create another value based on an existing value but the old value remains in a different memory space.
 
+** Code example
+
+Comes from the `examples\Lecture42` folder:
+
+     1 // should be undefined
+     2 var x;
+     3 console.log(x);
+
+Starts off w/ no value assigned for `var x`, therefore it will show up as `undefined` in the console. To test whether `x` is undefined, added to code:
+
+     4 
+     5 if (x == undefined) {
+     6   console.log("x is undefined"):
+     7 } 
+     8
+
+The message `"x is undefined"` appears in the Javascirpt console.
+
+Added this to code:
+
+     9 x = 5;
+    10 if (x == undefined) { 
+    11   console.log("x is undefined");
+    12 }
+    13 else { 
+    14   console.log("x has been defined");
+
 
 
 
