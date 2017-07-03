@@ -66,6 +66,8 @@ Added this to code:
     13 else { 
     14   console.log("x has been defined");
 
+In Javascript `undefined` is different from `not defined`. An `undefined` variable has been declared and memory has been allocated to it but no value has been assigned to it. But `not defined` means it hasn't even been declared, which will result in an error in the browser console. 
+
 
 
 
