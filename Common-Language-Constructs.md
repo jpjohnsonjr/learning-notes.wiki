@@ -19,10 +19,20 @@ An operation such as `console.log(undefined / 5);` will yield the output `NaN` t
 
 ## Equality
 
-Take the following sample code
+Take the following sample code:
 
     22 var x = 4, y = 4;
-    23 (x == y) {
+    23 if (x == y) {
+    24   console.log("x=4 is equal to y=4);
+    25 }
+    26 
+    27 x = "4";
+    28 if (x== y) {
+    29   console.log("x='4' is equal to y=4");
+    30 }
+
+
+
 
 
  
