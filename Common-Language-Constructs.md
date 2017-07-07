@@ -1,4 +1,4 @@
-## Example
+## Concatenation
 
 Take this sample code:
 
@@ -7,6 +7,17 @@ Take this sample code:
      3 string += " World";
      4 console.log(string + "!");
 
-* Line 1 declares the variable `string` and sets the value as `"Hello"`.
-* Line 2 adds to that string the value `" World"`. Note that the operation `string +=` is equivalent to `string = string + " World"`
+* Line 2 declares the variable `string` and sets the value as `"Hello"`.
+* Line 3 adds to that string the value `" World"`. Note that the operation `string +=` is equivalent to `string = string + " World"`
+* Line 4 concatenates in the output without changing the value of the declared variable.
+
+## Math operators
+
+Standard as in most programming languages: `+`,`-`,`*`,`/`. Precedence of parentheses also applies. For example, `console.log((5 + 4) / 3);` will output the value `3` to the console.
+
+An operation such as `console.log(undefined / 5);` will yield the output `NaN` to the console, which stands for "not a number". 
+
+ 
+
+
 
