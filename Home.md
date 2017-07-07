@@ -182,5 +182,6 @@ Started June 29, 2017
 <a name="jsconstructs"></a>
 #### Javascript Types and Common Language Constructs
 * Lecture 42: [[Javascript Types]]
+* Lecture 43: [[Common Language Constructs]]
 
 
