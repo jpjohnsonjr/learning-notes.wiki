@@ -15,7 +15,15 @@ Take this sample code:
 
 Standard as in most programming languages: `+`,`-`,`*`,`/`. Precedence of parentheses also applies. For example, `console.log((5 + 4) / 3);` will output the value `3` to the console.
 
-An operation such as `console.log(undefined / 5);` will yield the output `NaN` to the console, which stands for "not a number". 
+An operation such as `console.log(undefined / 5);` will yield the output `NaN` to the console, which stands for "not a number". This would usually be an indication of a bug -- something that was supposed to be passed along but was not. 
+
+## Equality
+
+Take the following sample code
+
+    22 var x = 4, y = 4;
+    23 (x == y) {
+
 
  
 
