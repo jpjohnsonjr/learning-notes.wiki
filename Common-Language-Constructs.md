@@ -50,6 +50,22 @@ Take for example the following code:
 
 Strict equality, using triple equals, will NOT convert variable types.
 
+## Boolean TRUE versus boolean FALSE
+
+### If statement (all false)
+
+Consider the following code:
+
+    51 if (false || null || 
+    52    undefined || "" || 0 || NaN) {
+    53   console.log("This line won't ever execute");
+    54 }
+    55 else {
+    56   console.log ("All false");
+    57 }
+
+
+
 
 
 
