@@ -48,6 +48,8 @@ Take for example the following code:
     43   .log("Strict: x='4' is NOT equal to y=4");
     44 }
 
+Strict equality, using triple equals, will NOT convert variable types.
+
 
 
 
