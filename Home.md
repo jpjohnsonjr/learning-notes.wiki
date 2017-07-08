@@ -183,5 +183,5 @@ Started June 29, 2017
 #### Javascript Types and Common Language Constructs
 * Lecture 42: [[Javascript Types]]
 * Lecture 43: [[Common Language Constructs]]
-
+* Lecture 44: [[Handling Default Values]]
 
