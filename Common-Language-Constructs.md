@@ -75,7 +75,39 @@ What Lines 52-53 mean:
   * `0`
   * `NaN`
 
+### If statement (all true)
 
+Consider the following code:
+
+    60 if (true && "hello" && 1 && -1 && "false") {
+    61   console.log("All true");
+    62 }
+
+Two ampersands serve as logical "AND" operator. If all statements get evaluated as true then, will all be true. Note that putting `"false"` in quotes makes it a string instead of a reserved word, and therefore true. 
+
+## Best practices for `{}` style
+
+In Javascript, the use of curly braces is not just a matter of style; it actually matters from a standpoint of syntax. Take the following example code:
+
+    71 function a()
+    72 {
+    73   return
+    74   {
+    75     name: "Yaakov"
+    76   };
+    77 }
+    78
+    79 function b() {
+    80   return {
+    81     name: "Yaakov"
+    82   };
+    83 }
+    84 
+    85 console.log(a());
+    86 console.log(b());
+
+
+ 
 
 
 
