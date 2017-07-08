@@ -64,6 +64,17 @@ Consider the following code:
     56   console.log ("All false");
     57 }
 
+What Lines 52-53 mean:
+
+* Term "false" will always be evaluated as false
+* Double bars (`||`) are `or` symbol. If the first argument is evaluated as TRUE, processing stops. (In this case it continues.)
+* These values are always "coerced" to being false:
+  * `null`
+  * `undefined`
+  * blank (`""`)
+  * `0`
+  * `NaN`
+
 
 
 
