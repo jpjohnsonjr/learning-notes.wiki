@@ -31,7 +31,7 @@ Take the following sample code:
     29   console.log("x='4' is equal to y=4");
     30 }
 
-
+Note shortcut in Line 22, declaring two variables at the same time. 
 
 
 
