@@ -106,9 +106,21 @@ In Javascript, the use of curly braces is not just a matter of style; it actuall
     85 console.log(a());
     86 console.log(b());
 
+In the above code, function `a` will execute as "undefined" while function `b` will execute as `Object {name: "Yaakov"}`. The reason `a` executes as undefined is that Javascript does not find anything after `return` and therefore inserts (virtually) a semicolon after it. 
 
- 
+## For loop
 
+    90 var sum = 0;
+    91 for (var i = 0; i < 10; i++ {
+    92   sum = sum + i;
+    93 }
+    94 console.log("sum of 0 through 9 is: " + sum);
+
+This will loop between 0 to 9 and sum everything through. Parts of the loop:
+
+* `var i = 0` is the initialization
+* `i < 10` is the condition
+* `i++` is the increment (`i++` is the same as `i = i + 1`)
 
 
 
