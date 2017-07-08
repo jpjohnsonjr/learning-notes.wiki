@@ -31,7 +31,23 @@ Take the following sample code:
     29   console.log("x='4' is equal to y=4");
     30 }
 
-Note shortcut in Line 22, declaring two variables at the same time. 
+Note shortcut in Line 22, declaring two variables at the same time. Line 23 compares value of x to y using double equal sign. Common mistake is to use only a single equals. If that is done, would take value of y, place it in x, and use the result as the value to evaluate whether true or not. 
+
+Line 27 sets value of x as a string rather than as a number 4. Lines 28-29 demonstrate concept of "type coercion." If using comparison such as `x==y` when there are two different variables, it will change the types to be like each other. 
+
+## Strict equality
+
+Take for example the following code:
+
+    37 if (x === y) {
+    38   console.log("Strict: x='4' is equal to y=4");
+    39 }
+    40
+    41 else {
+    42   console
+    43   .log("Strict: x='4' is NOT equal to y=4");
+    44 }
+
 
 
 
