@@ -26,6 +26,7 @@ Notes from Coursera Johns Hopkins Course
    * [Module 4: Introduction to Javascript](#introjavascript)
      * [Javascript Basics](#jsbasics)
      * [Javascript Types and Common Language Constructs](#jsconstructs)
+     * [Objects and Functions in Javascript](#jsobjects)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -184,4 +185,8 @@ Started June 29, 2017
 * Lecture 42: [[Javascript Types]]
 * Lecture 43: [[Common Language Constructs]]
 * Lecture 44: [[Handling Default Values]]
+
+<a name="jsobjects"></a>
+#### Objects and Functions in Javascript
+* Lecture 45: [[Creating Objects Using 'new Object()' Syntax]]
 
