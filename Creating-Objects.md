@@ -1,7 +1,7 @@
 ## About Objects
 For review, an object is a collection of name / value pairs.
 
-## Overview
+## Creating Objects Using 'new Object()' Syntax
 
 Take the following code:
 
@@ -45,6 +45,10 @@ Line 9 outputs to console: `Company CEO name is Mark` because
 Line 12 outputs to console: `Facebook` because it calls the object of `company` and the property of `name`.
 
 Line 16 outputs to console: `Stock price is: 110` because Line 13 creates `var stockPropName` and then Line 14 defines the value of `company[stockPropName]` as 110.
+
+## More Concise Example
+
+
 
 
 
