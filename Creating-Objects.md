@@ -57,6 +57,9 @@ The following syntax creates an object in a simpler (better way):
     26   $stock: 110
     27 };
     28
+    29 console.log(facebook);
+
+Could also replace line 26 with `"stock of company": 110`.
 
 
 
