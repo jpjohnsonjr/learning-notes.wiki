@@ -1,7 +1,7 @@
 ## About Objects
 For review, an object is a collection of name / value pairs.
 
-## Example
+## Overview
 
 Take the following code:
 
@@ -10,6 +10,8 @@ Take the following code:
      4 console.log(company);
 
 This creates a variable called "company" and sets its type to Object. In Javascript, when an property is created that doesn't exist yet, setting a value makes it exist. For example, lines 3-4 above will cause `Object {name: "Facebook"} script.js:4` to output to the console.
+
+## Verbose Example
 
 The following is a rather verbose way to create an object:
 
@@ -29,5 +31,20 @@ The following is a rather verbose way to create an object:
     15
     16 console.log("Stock price is " + 
     17   company[stockPropName]);
+
+Line 8 outputs to console: `Object {name: "Facebook", ceo: Object}` because:
+
+* Line 2 creates the variable `company` and defines it as `new Object();`
+* Line 3 defines the `name` as "Facebook".
+* Line 4 creates a new property of `company` called `ceo` and defines it as `new Object();`
+
+Line 9 outputs to console: `Company CEO name is Mark` because
+
+* Line 5 creates a property of `company.ceo` called `firstName` and assigns the value "Mark".
+
+Line 12 outputs to console: `Facebook` because it calls the object of `company` and the property of `name`.
+
+Line 16 outputs to console: `Stock price is: 110` because Line 13 creates `var stockPropName` and then Line 14 defines the value of `company[stockPropName]` as 110.
+
 
 
