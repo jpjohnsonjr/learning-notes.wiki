@@ -46,6 +46,17 @@ Line 16 outputs to console: `Stock price is: 110` because Line 13 creates `var s
 
 ## Creating Objects Using Object Literal Syntax
 
+The following syntax creates an object in a simpler (better way):
+
+    20 var facebook = { 
+    21   name: "Facebook",
+    22   ceo: {
+    23     firstName: "Mark",
+    24     favColor: "blue"
+    25   },
+    26   $stock: 110
+    27 };
+    28
 
 
 
