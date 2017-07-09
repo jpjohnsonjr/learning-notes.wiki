@@ -11,8 +11,6 @@ Take the following code:
 
 This creates a variable called "company" and sets its type to Object. In Javascript, when an property is created that doesn't exist yet, setting a value makes it exist. For example, lines 3-4 above will cause `Object {name: "Facebook"} script.js:4` to output to the console.
 
-## Verbose Example
-
 The following is a rather verbose way to create an object:
 
      2 var company = new Object(); 
@@ -46,7 +44,7 @@ Line 12 outputs to console: `Facebook` because it calls the object of `company` 
 
 Line 16 outputs to console: `Stock price is: 110` because Line 13 creates `var stockPropName` and then Line 14 defines the value of `company[stockPropName]` as 110.
 
-## More Concise Example
+## Creating Objects Using Object Literal Syntax
 
 
 
