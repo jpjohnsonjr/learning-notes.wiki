@@ -23,9 +23,9 @@ This will output the following to the console:
      15         script.js:6
      v.1.0.0    script.js:8
 
-Here's an this extension of the code:
+Here are extensions of this code:
 
-    11 function(makeMultiplier(mutiplier) {
+    11 function(makeMultiplier(multiplier) {
     12   var myFunc = function (x) {
     13     return.multiplier * x;
     14   };
@@ -37,9 +37,17 @@ Here's an this extension of the code:
     20 console.log(multiplyBy3(10));
     21 var doubleAll = makeMultiplier(2);
     22 console.log(doubleAll(100));
-    23
-    24
-    25
+
+
+Above Explained:
+
+* Line 11 - Declares new function called `makeMultiplier` with one argument `multiplier`.
+* Line 12 - Indicates that the function will perform the task of assigning a variable called `myFunc` the value of the function of the variable `x` (declared above as an argument of the function `multiply`) times the value of multiplier.
+* Line 13 - Returns the value of the variable `myFunc`.
+
+
+
+
     26 // Passing function as arguments
     27 function doOperationOn(x, operation) {
     28    return operation(x);
@@ -50,9 +58,6 @@ Here's an this extension of the code:
     33 result = doOperationOn(100, doubleAll);
     34 console.log(result);
 
-Explained
-
-* Line 11 
 
 
 
