@@ -46,6 +46,7 @@ Above Explained:
 * Line 13 - Returns the value of the variable `myFunc`.   
 
 
+
     26 // Passing function as arguments
     27 function doOperationOn(x, operation) {
     28    return operation(x);
