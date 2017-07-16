@@ -176,18 +176,18 @@ Started June 29, 2017
 <a name="jsbasics"></a>
 #### Javascript Basics
 
-* Lecture 40, Part 1: [[Adjusting Development Environment for Javascript Development]]
-* Lecture 40, Part 2: [[Where to Place Javascript]]
-* Lecture 41: [[Defining Variables, Function, and Scope]]
+* **Lecture 40, Part 1: [[Adjusting Development Environment for Javascript Development]]**
+* **Lecture 40, Part 2: [[Where to Place Javascript]]**
+* **Lecture 41: [[Defining Variables, Function, and Scope]]**
 
 <a name="jsconstructs"></a>
 #### Javascript Types and Common Language Constructs
-* Lecture 42: [[Javascript Types]]
-* Lecture 43: [[Common Language Constructs]]
-* Lecture 44: [[Handling Default Values]]
+* **Lecture 42: [[Javascript Types]]**
+* **Lecture 43: [[Common Language Constructs]]**
+* **Lecture 44: [[Handling Default Values]]**
 
 <a name="jsobjects"></a>
 #### Objects and Functions in Javascript
-* Lecture 45: [[Creating Objects]] - Includes parts both for creating objects using 'new Object()' syntax and using Literal syntax
-* Lecture 46: [[Functions Explained]]
+* **Lecture 45: [[Creating Objects]]** - Includes parts both for creating objects using 'new Object()' syntax and using Literal syntax
+* **Lecture 46: [[Functions Explained]]**
 
