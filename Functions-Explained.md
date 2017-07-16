@@ -45,7 +45,14 @@ Here's an this extension of the code:
     28    return operation(x);
     29 }
     30
-    31 var result = doOperationOn(5);
+    31 var result = doOperationOn(5, multiplyBy3);
+    32 console.log(result);
+    33 result = doOperationOn(100, doubleAll);
+    34 console.log(result);
+
+Explained
+
+* Line 11 
 
 
 
