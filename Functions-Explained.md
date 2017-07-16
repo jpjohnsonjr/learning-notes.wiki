@@ -1,4 +1,4 @@
-** About
+## About 
 Functions are "first-class data types." That means, anything that can be done with a variable or object can also be done with a function. That means, for example: 
 
 * Can be passed
