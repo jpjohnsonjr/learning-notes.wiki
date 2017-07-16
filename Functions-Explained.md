@@ -42,7 +42,9 @@ Above Explained:
 
 * Line 11 - Declares new function called `makeMultiplier` with one argument `multiplier`.
 * Line 12 - Indicates that the function will perform the task of assigning a variable called `myFunc` the value of the function of the variable `x` (declared above as an argument of the function `multiply`) times the value of multiplier.
-* Line 13 - Returns the value of the variable `myFunc`.   
+* Line 13 - Returns the value of the variable `myFunc`.  
+* Line 19 - Declares a variable called `multiplyBy3` and sets its value to `makeMultiplier` with an argument of `3`.
+* Line 21 - Declares a variable called `doubleAll` and sets its value to `makeMultiplier` with an argument of `2`.
 
 Here's a further extension:
 
