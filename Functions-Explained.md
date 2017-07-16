@@ -18,5 +18,13 @@ Because functions are objects, should be possible to set properties on them. Tak
      7 multiply.version = "v.1.0.0";
      8 console.log(multiply.version);
 
+This will output the following to the console:
+
+     15         script.js:6
+     v.1.0.0    script.js:8
+
+
+
+
 
 
