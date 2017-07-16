@@ -43,10 +43,7 @@ Above Explained:
 
 * Line 11 - Declares new function called `makeMultiplier` with one argument `multiplier`.
 * Line 12 - Indicates that the function will perform the task of assigning a variable called `myFunc` the value of the function of the variable `x` (declared above as an argument of the function `multiply`) times the value of multiplier.
-* Line 13 - Returns the value of the variable `myFunc`.
-
-
-
+* Line 13 - Returns the value of the variable `myFunc`. 
 
     26 // Passing function as arguments
     27 function doOperationOn(x, operation) {
