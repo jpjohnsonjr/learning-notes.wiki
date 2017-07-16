@@ -14,4 +14,9 @@ Because functions are objects, should be possible to set properties on them. Tak
      3 function multiply(x, y) {
      4   return x * y;
      5 }
+     6 console.log(multiply(5, 3));
+     7 multiply.version = "v.1.0.0";
+     8 console.log(multiply.version);
+
+
 
