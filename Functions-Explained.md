@@ -60,9 +60,10 @@ Here's a further extension:
 
 Above explained:
 
-* Line 27 creates a functin called `doOperationOn` with arguments `x` and `operation`. 
-* Line 28 returns the value of operation as `x`.
-* Line 31 declares a variable called `result` and sets its value to that of `doOperationOn` with arguments `5` and `multiplyBy3`.
+* Line 27 - creates a function called `doOperationOn` with arguments `x` and `operation`. 
+* Line 28 - returns the value of operation as `x`.
+* Line 31 - declares a variable called `result` and sets its value to that of `doOperationOn` with arguments `5` and `multiplyBy3`. (Should be `15`.)
+* Line 33 - returns the result of `doOperationOn` with arguments `100` and `doubleAll`. (Should be `200`.)
 
 
 
