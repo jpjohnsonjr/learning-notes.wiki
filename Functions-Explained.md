@@ -23,7 +23,18 @@ This will output the following to the console:
      15         script.js:6
      v.1.0.0    script.js:8
 
+Here's an this extension of the code:
 
+    11 function(makeMultiplier(mutiplier) {
+    12   var myFunc = function (x) {
+    13     return.multiplier * x;
+    14   };
+    15
+    16 return myFunc;
+    17 }
+    18 
+    19 
+ 
 
 
 
