@@ -189,4 +189,5 @@ Started June 29, 2017
 <a name="jsobjects"></a>
 #### Objects and Functions in Javascript
 * Lecture 45: [[Creating Objects]] - Includes parts both for creating objects using 'new Object()' syntax and using Literal syntax
+* Lecture 46: [[Functions Explained]]
 
