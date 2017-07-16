@@ -5,3 +5,5 @@ Functions are "first-class data types." That means, anything that can be done wi
 * Can be assigned to a variable
 * Can be passed as an argument to another function
 * Can return it as a result from a function
+
+Functions are regular objects in Javascript. 
