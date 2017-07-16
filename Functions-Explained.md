@@ -38,7 +38,6 @@ Here are extensions of this code:
     21 var doubleAll = makeMultiplier(2);
     22 console.log(doubleAll(100));
 
-
 Above Explained:
 
 * Line 11 - Declares new function called `makeMultiplier` with one argument `multiplier`.
@@ -57,6 +56,11 @@ Here's a further extension:
     33 result = doOperationOn(100, doubleAll);
     34 console.log(result);
 
+Above explained:
+
+* Line 27 creates a functin called `doOperationOn` with arguments `x` and `operation`. 
+* Line 28 returns the value of operation as `x`.
+* Line 31 declares a variable called `result` and sets its value to that of `doOperationOn` with arguments `5` and `multiplyBy3`.
 
 
 
