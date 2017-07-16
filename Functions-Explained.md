@@ -33,8 +33,19 @@ Here's an this extension of the code:
     16 return myFunc;
     17 }
     18 
-    19 
- 
+    19 var multiplyBy3 = makeMultiplier(3);
+    20 console.log(multiplyBy3(10));
+    21 var doubleAll = makeMultiplier(2);
+    22 console.log(doubleAll(100));
+    23
+    24
+    25
+    26 // Passing function as arguments
+    27 function doOperationOn(x, operation) {
+    28    return operation(x);
+    29 }
+    30
+    31 var result = doOperationOn(5);
 
 
 
