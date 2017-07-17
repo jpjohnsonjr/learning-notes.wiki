@@ -190,5 +190,5 @@ Started June 29, 2017
 #### Objects and Functions in Javascript
 * **Lecture 45: [[Creating Objects]]** - Includes parts both for creating objects using 'new Object()' syntax and using Literal syntax
 * **Lecture 46: [[Functions Explained]]**
-* **Lecture 47: [[Passing Variables by Value vs. Reference]]
+* **Lecture 47: [[Passing Variables by Value vs. by Reference]]
 
