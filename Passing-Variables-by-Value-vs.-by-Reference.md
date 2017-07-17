@@ -1,6 +1,6 @@
 ## About
 
-What does it mean to "pass a value by variable"?
+What does it mean to "pass a variable by value"?
 
 > Given b=a, passing / copying by variable means changing the value in b does not change the value stored in a and vice versa
 
@@ -10,5 +10,5 @@ What does it mean to "pass a value by reference"?
 
 > Given b=a, passing / copying by reference means changing copied value in b does affect the value stored in a and vice versa.
 
-
+_In Javascript, primitives are passed by value, objects are passed by reference._
 
