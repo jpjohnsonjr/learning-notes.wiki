@@ -19,6 +19,10 @@ Take for example the following code snip-its:
     var a = 7;
     var b = a;
 
+What happens in the above snip-it?
+
+1. Memory is allocated to a with value 7. (Memory address "0x001")
+2. We declare variable b and copy the contents of variable a into b. (Memory address "0x002")
 
     var a = {x: 7};
     var b = a;
