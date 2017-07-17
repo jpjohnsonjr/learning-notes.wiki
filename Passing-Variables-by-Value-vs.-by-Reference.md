@@ -12,3 +12,13 @@ What does it mean to "pass a value by reference"?
 
 _In Javascript, primitives are passed by value, objects are passed by reference._
 
+## Examples
+
+Take for example the following code snip-its:
+
+    var a = 7;
+    var b = a;
+
+
+    var a = {x: 7};
+    var b = a;
