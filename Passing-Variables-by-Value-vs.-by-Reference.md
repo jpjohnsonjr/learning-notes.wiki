@@ -16,13 +16,15 @@ _In Javascript, primitives are passed by value, objects are passed by reference.
 
 Take for example the following code snip-its:
 
-    var a = 7;
-    var b = a;
+     1 var a = 7;
+     2 var b = a;
+     3 b = 5;
 
 What happens in the above snip-it?
 
-1. Memory is allocated to a with value 7. (Memory address "0x001")
-2. We declare variable b and copy the contents of variable a into b. (Memory address "0x002")
+* Line 1: Memory is allocated to a with value 7. (Memory address "0x001")
+* Line 2: We declare variable b and copy the contents of variable a into b. (Memory address "0x002")
+* Line 3: We overwrite the value in Memory address 0x002 with a new value: 5.
 
     var a = {x: 7};
     var b = a;
