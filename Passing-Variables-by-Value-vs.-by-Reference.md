@@ -109,6 +109,8 @@ Both the a and b variables are referencing the same location in memory. They are
     ... 
     43 console.log(value);
 
+The above will display `changePrimitive` value as 7 before and 5 after.
+
 
 
 
