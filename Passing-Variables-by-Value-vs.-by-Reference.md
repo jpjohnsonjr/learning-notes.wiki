@@ -93,4 +93,22 @@ The example above illustrates what happens when values are copied by reference. 
 
 Both the a and b variables are referencing the same location in memory. They are not simply one-time copies of each other. When the reference changes, the value of the variables changes and thus the output changes.
 
+#### Example using a function (consoled annotations excluded from code for brevity)
+
+    30 function changePrimitive(primValue) {
+    ...
+    33   console.log(primValue);
+    34
+    35 primValue = 5;
+    ... 
+    37 console.log(primValue);
+    38 }
+    39 
+    40 var value = 7;
+    41 changePrimitive(value);
+    ... 
+    43 console.log(value);
+
+
+
 
