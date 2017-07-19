@@ -30,3 +30,4 @@ Below is the same scenario, but with objects rather than variables:
 
     var a = {x: 7};
     var b = a;
+
