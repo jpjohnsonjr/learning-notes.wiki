@@ -26,5 +26,7 @@ What happens in the above snip-it?
 * Line 2: We declare variable b and copy the contents of variable a into b. (Memory address "0x002")
 * Line 3: We overwrite the value in Memory address 0x002 with a new value: 5.
 
+Below is the same scenario, but with objects rather than variables:
+
     var a = {x: 7};
     var b = a;
