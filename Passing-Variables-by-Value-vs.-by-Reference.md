@@ -56,5 +56,19 @@ The end result is that the value of a is also changed through this operation.
      9 console.log("a: " + a);
     10 console.log("b: " + b);
 
+The example above illustrates what happens when variables are copied by value. Consoling the result out results in the following outputs:
+
+**Lines 2-5 will display in the console as follows:**
+
+    a: 7          script.js:4
+    b: 7          script.js:5
+
+**Lines 9-10 will display in the console as follows:**
+
+    a: 7          script.js:9
+    b: 5          script.js:10
+
+Because values are primitive (not objects), copying b to a in lines 2-5 is a one-time thing; when the value of b is changed separately, they "go their separate ways."
+
 
 
