@@ -86,5 +86,11 @@ Because values are primitive (not objects), copying b to a in lines 2-5 is a one
 
 The example above illustrates what happens when values are copied by reference. Consoling the result out displays the following outputs:
 
- 
+    Object {x: 7}         script.js:16
+    Object {x: 7}         script.js:17
+    Object {x: 5}         script.js:21
+    Object {x: 5}         script.js:22
+
+Both the a and b variables are referencing the same location in memory. They are not simply one-time copies of each other. When the reference changes, the value of the variables changes and thus the output changes.
+
 
