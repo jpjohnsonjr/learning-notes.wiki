@@ -60,12 +60,12 @@ The end result is that the value of a is also changed through this operation.
 
 The example above illustrates what happens when variables are copied by value. Consoling the result out results in the following outputs:
 
-**Lines 2-5 will display in the console as follows:**
+##### Lines 2-5 will display in the console as follows:
 
     a: 7          script.js:4
     b: 7          script.js:5
 
-**Lines 9-10 will display in the console as follows:**
+##### Lines 9-10 will display in the console as follows:
 
     a: 7          script.js:9
     b: 5          script.js:10
