@@ -30,9 +30,11 @@ Below is the same scenario, but with objects rather than variables:
 
      4 var a = {x: 7};
      5 var b = a;
+     6 b.x = 5;
 
 What's happening here?
 
-* Line 1: Memory address 0x001 references the property of `x:7` in memory address 0x003.
+* Line 4: Memory address 0x001 references the property of `x:7` in memory address 0x003.
 * Line 5: b is set as equivalent to a and is allocated a memory address 0x004, which also references 0x003.
+* Line 6: Updates the memory location to which b is pointing, giving it a value of 5 instead of 7.
 
