@@ -58,7 +58,7 @@ The end result is that the value of a is also changed through this operation.
      9 console.log("a: " + a);
     10 console.log("b: " + b);
 
-The example above illustrates what happens when variables are copied by value. Consoling the result out results in the following outputs:
+The example above illustrates what happens when variables are copied by value. Consoling the result out displays following outputs:
 
 ##### Lines 2-5 will display in the console as follows:
 
@@ -84,5 +84,7 @@ Because values are primitive (not objects), copying b to a in lines 2-5 is a one
     21 console.log(a);
     22 console.log(b);
 
+The example above illustrates what happens when values are copied by reference. Consoling the result out displays the following outputs:
 
+ 
 
