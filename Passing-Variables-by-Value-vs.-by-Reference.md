@@ -12,7 +12,7 @@ What does it mean to "pass a value by reference"?
 
 _In Javascript, primitives are passed by value, objects are passed by reference._
 
-## Examples
+## Basic Examples
 
 ### Passing by Value
 
@@ -44,9 +44,9 @@ What's happening here?
 
 The end result is that the value of a is also changed through this operation.
 
-### More example of copy by reference vs. by value
+### More Detailed Examples
 
-**An illustration of copy by value (primitives):**
+#### An illustration of copy by value (primitives)
 
      2 var a = 7;
      3 var b = a;
@@ -71,6 +71,18 @@ The example above illustrates what happens when variables are copied by value. C
     b: 5          script.js:10
 
 Because values are primitive (not objects), copying b to a in lines 2-5 is a one-time thing; when the value of b is changed separately, they "go their separate ways."
+
+#### An illustration of copy by reference (objects)
+
+    14 var a = { x: 7 };
+    15 var b = a;
+    16 console.log(a);
+    17 console.log(b);
+    18
+    19 b.x = 5;
+    20 console.log("after b.x update")
+    21 console.log(a);
+    22 console.log(b);
 
 
 
