@@ -46,6 +46,8 @@ The end result is that the value of a is also changed through this operation.
 
 ### More example of copy by reference vs. by value
 
+**An illustration of copy by value (primitives):**
+
      2 var a = 7;
      3 var b = a;
      4 console.log("a: " + a);
