@@ -14,6 +14,8 @@ _In Javascript, primitives are passed by value, objects are passed by reference.
 
 ## Examples
 
+### Passing by Value
+
 Take for example the following code snip-its:
 
      1 var a = 7;
@@ -25,6 +27,8 @@ What happens in the above snip-it?
 * Line 1: Memory is allocated to a with value 7. (Memory address "0x001")
 * Line 2: We declare variable b and copy the contents of variable a into b. (Memory address "0x002")
 * Line 3: We overwrite the value in Memory address 0x002 with a new value: 5.
+
+### Passing by Reference
 
 Below is the same scenario, but with objects rather than variables -- "passed by reference":
 
@@ -39,4 +43,18 @@ What's happening here?
 * Line 6: Updates the memory location to which b is pointing, giving it a value of 5 instead of 7.
 
 The end result is that the value of a is also changed through this operation.
+
+### More example of copy by reference vs. by value
+
+     2 var a = 7;
+     3 var b = a;
+     4 console.log("a: " + a);
+     5 console.log("b: " + b);
+     6
+     7 b = 5;
+     8 console.log("after b update:");
+     9 console.log("a: " + a);
+    10 console.log("b: " + b);
+
+
 
