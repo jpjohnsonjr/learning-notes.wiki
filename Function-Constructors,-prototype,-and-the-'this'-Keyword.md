@@ -16,4 +16,16 @@ Brief annotation:
 
 ## About Function Constructors
 
+Consider the following block of code:
 
+     2 function Circle (radius) {
+     3   this.radius = radius;
+     4 }
+     5 
+     6 var myCircle = new Circle(10);
+     7 console.log(myCircle);
+
+Annotation of above:
+
+* Line 2: Declares a function named `Circle` and assigns one argument, `radius`. By convention of capitalizing the function (NOT a syntax requirement), we know that `Circle` is intended to be a constructor.
+*  
