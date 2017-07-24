@@ -14,3 +14,6 @@ Brief annotation:
 * Line 2: Indicates that the action taken by the function `test` will be to output the remark `"Hello Coursera!"` to the console log.
 * Line 4: Executes the function `test`
 
+## About Function Constructors
+
+
