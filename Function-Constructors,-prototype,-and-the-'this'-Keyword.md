@@ -28,4 +28,7 @@ Consider the following block of code:
 Annotation of above:
 
 * Line 2: Declares a function named `Circle` and assigns one argument, `radius`. By convention of capitalizing the function (NOT a syntax requirement), we know that `Circle` is intended to be a constructor.
-*  
+* Line 3: Declares that the `radius` property of the current object is the same as `radius`.
+* Line 6: Declares a variable called `myCircle` that is an instance of the function `Circle` and says its radius value is `10`.
+* Line 7: Outputs the value of `myCircle` to the console.
+
