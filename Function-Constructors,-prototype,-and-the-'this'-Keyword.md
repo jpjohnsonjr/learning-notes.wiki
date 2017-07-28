@@ -32,5 +32,15 @@ Annotation of above:
 * Line 6: Declares a variable called `myCircle` that is an instance of the function `Circle` and says its radius value is `10`.
 * Line 7: Outputs the value of `myCircle` to the console. That output looks like this: `Circle {radius: 10}`
 
+### Adding Methods
+
+In Javascript, methods are functions that are set on properties of objects. Here is an extension of the example above:
+
+     2 function Circle (radius) {
+     3   this.radius = radius;
+     4 }
+     5 
+     6 var myCircle = new Circle(10);
+     7 console.log(myCircle);
 
 
