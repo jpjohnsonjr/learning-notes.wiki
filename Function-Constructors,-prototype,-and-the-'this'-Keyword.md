@@ -38,6 +38,10 @@ In Javascript, methods are functions that are set on properties of objects. Here
 
      2 function Circle (radius) {
      3   this.radius = radius;
+     4
+     5   this.getArea = 
+     6     function() {
+     7       return Math.PI * Math.pow(this.radius, 2);
      4 }
      5 
      6 var myCircle = new Circle(10);
