@@ -55,3 +55,19 @@ Annotation of above:
 * Line 7 calculates getArea by returning the method `Math.PI` times the value of `this.radius` squared (using the method `Math.pow` -- the second argument is an exponent, so in this case `2`.
 
 Problem with this approach: It's OK that each instance of `Circle` will have its own radius, because that's the nature of a circle, but this function will make the code perhaps unnecessarily complex because each new instance of `Circle` will create its own `this.getArea`.
+
+Here's a solution:
+
+     2 function Circle (radius) {
+     3   this.radius = radius;
+     4 }
+     5 Circle.prototype.getArea = 
+     6   function() {
+     7     return Math.PI * Math.pow(this.radius, 2);
+     8   }
+     9 }
+    10 
+    11 var myCircle = new Circle(10);
+    12 console.log(myCircle.getArea());
+
+Lines 5-7 create a property that is going to be present on every single instance of the object by creating a prototype. 
