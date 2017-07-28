@@ -42,9 +42,14 @@ In Javascript, methods are functions that are set on properties of objects. Here
      5   this.getArea = 
      6     function() {
      7       return Math.PI * Math.pow(this.radius, 2);
-     4 }
-     5 
-     6 var myCircle = new Circle(10);
-     7 console.log(myCircle);
+     8     }
+     9 }
+    10 
+    11 var myCircle = new Circle(10);
+    12 console.log(myCircle.getArea());
 
+Annotation of above:
 
+* Line 5 creates a function that is a property of Circle called called `getArea`
+* Line 6 defines `getArea` as a function
+* Line 7 calculates getArea by returning the method `Math.PI` times the value of `this.radius` squared (using the method `Math.pow` -- the second argument is an exponent, so in this case `2`.
