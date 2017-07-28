@@ -53,3 +53,5 @@ Annotation of above:
 * Line 5 creates a function that is a property of Circle called called `getArea`
 * Line 6 defines `getArea` as a function
 * Line 7 calculates getArea by returning the method `Math.PI` times the value of `this.radius` squared (using the method `Math.pow` -- the second argument is an exponent, so in this case `2`.
+
+Problem with this approach: It's OK that each instance of `Circle` will have its own radius, because that's the nature of a circle, but this function will make the code perhaps unnecessarily complex because each new instance of `Circle` will create its own `this.getArea`.
