@@ -192,5 +192,5 @@ Started June 29, 2017
 * **Lecture 46: [[Functions Explained]]**
 * **Lecture 47: [[Passing Variables by Value vs. by Reference]]**
 * **Lecture 48: [[Function Constructors, prototype, and the 'this' Keyword]]**
-* **Lecture 49: [[Object Literals and the 'this' Keyword]]**
+* **Lecture 49: Object Literals and the 'this' Keyword:** See Lecture 49 video and JS sample file and pay special attention to discussion of 'this' keyword. 
 
