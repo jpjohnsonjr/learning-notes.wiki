@@ -22,3 +22,7 @@ Consider the following block of code:
     19  console.log(doubleAll(10));
     20
 
+Here's what's going on:
+
+* **Line 2** declares a function called `makeMultiplier` with one argument called `multiplier`.
+* **Line 4** creates function `b` within function `makeMultiplier`; it simply outputs to the console the string `Multiplier is` and concatenates it with the value of `multiplier`.
