@@ -198,4 +198,6 @@ Started June 29, 2017
 <a name="arraysetc"></a>
 #### Arrays, Closures, and Namespaces
 * **Lecture 50: [[Arrays]]**
+* **Lecture 51: [[Closures]]**
+
 
