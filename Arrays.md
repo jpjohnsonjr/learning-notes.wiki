@@ -41,4 +41,15 @@ Above, `names.length` references a default property of an array, `length`, defin
 
 Note that in Javascript, arrays can be "sparse," meaning that they can have gaps at different positions where no value is assigned for example, for the above code, we could add `names[100] = "Jim"`, and this would be allowable. Positions 3 through 99 would output as `undefined`, but `Jim` would output when the loop got to 100. The value of `name.length` would be extended automatically.
 
+### An Issue with `for` Loops and Arrays
 
+An issue arises when using a `for` loop on an object literal. Consider the following:
+
+    42 var names2 = ["Yaakov", "John", "Joe"];
+    43 names2.greeting = "Hi!";
+    44 
+    45 for (var name in names2) {
+    46   console.log("Hello " + names2[name]);
+    47 }
+
+This will output `Yaakov`,`John`,`Joe`, and `Hi!` because the property in an object literal that is an array is simply counted as another value in the array.
