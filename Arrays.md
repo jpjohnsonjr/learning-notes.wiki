@@ -19,3 +19,13 @@ From the above, we can see the following reflected in the console output:
 * Line 5: The third position (2) contains a function
 * Line 8: The fourth position (3) contains an object
 
+## Creating Arrays Using Shorthand Notation
+
+Here's an example:
+
+    16 var names = [];
+
+The empty brackets creates an array. Values can also be instantly assigned to each position in the array in a comma-separated list:
+
+    16 var names = ["Yaakov", "John", "Joe"];
+
