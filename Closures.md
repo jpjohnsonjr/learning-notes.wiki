@@ -28,3 +28,4 @@ Here's what's going on:
 * **Line 4** creates function `b` within function `makeMultiplier`; it simply outputs to the console the string `Multiplier is` and concatenates it with the value of `multiplier`.
 * **Lines 10-12** return the result of function `x`, which is the product of the value of `multiplier` and `x`.
 * **Line 18** declares the variable `doubleAll` and sets its value to that of `makeMultiplier` with an argument value of `2`.
+* **Line 19** outputs to the console the value of the variable `doubleAll` which carries one argument of `10` in the place where `makeMultiplier` is, leading to a result of `20`.
