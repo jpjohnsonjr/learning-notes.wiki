@@ -27,6 +27,7 @@ Notes from Coursera Johns Hopkins Course
      * [Javascript Basics](#jsbasics)
      * [Javascript Types and Common Language Constructs](#jsconstructs)
      * [Objects and Functions in Javascript](#jsobjects)
+     * [Arrays, Closures, and Namespaces](#arraysetc)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -193,4 +194,8 @@ Started June 29, 2017
 * **Lecture 47: [[Passing Variables by Value vs. by Reference]]**
 * **Lecture 48: [[Function Constructors, prototype, and the 'this' Keyword]]**
 * **Lecture 49: Object Literals and the 'this' Keyword:** See Lecture 49 video and JS sample file and pay special attention to discussion of 'this' keyword. 
+
+<a name="arraysetc"></a>
+#### Arrays, Closures, and Namespaces
+* **Lecture 50: [[Arrays]]**
 
