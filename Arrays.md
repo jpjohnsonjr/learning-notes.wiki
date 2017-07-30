@@ -29,3 +29,12 @@ The empty brackets creates an array. Values can also be instantly assigned to ea
 
     16 var names = ["Yaakov", "John", "Joe"];
 
+## Looping Over an Array
+
+Here's a loop using the array declared above as Line 16:
+
+    19 for (var i = 0; i < names.length; i++) {
+    20   console.log ("Hello " + names)
+    21 };
+
+Above, `names.length` references a default property of an array, `length`, defined by the number items in the array. 
