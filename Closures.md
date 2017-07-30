@@ -32,4 +32,8 @@ Here's what's going on:
 
 This works because, when a function is executed, it gets:
 
-1. Its own execution environment, isolated from everything else. 
+1. Its own execution environment, isolated from everything else. Then:
+2. Its own `this` variable, and
+3. A reference to its outer lexical environment.
+
+This is an example of a Javascript closure.
