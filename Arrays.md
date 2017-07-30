@@ -34,7 +34,11 @@ The empty brackets creates an array. Values can also be instantly assigned to ea
 Here's a loop using the array declared above as Line 16:
 
     19 for (var i = 0; i < names.length; i++) {
-    20   console.log ("Hello " + names)
+    20   console.log ("Hello " + names[i])
     21 };
 
-Above, `names.length` references a default property of an array, `length`, defined by the number items in the array. 
+Above, `names.length` references a default property of an array, `length`, defined by the number items in the array. As the loop operates, the `[i]` after `names` will cause the output to use each of the values in the array in turn.
+
+Note that in Javascript, arrays can be "sparse," meaning that they can have gaps at different positions where no value is assigned for example, for the above code, we could add `names[100] = "Jim"`, and this would be allowable. Positions 3 through 99 would output as `undefined`, but `Jim` would output when the loop got to 100. The value of `name.length` would be extended automatically.
+
+
