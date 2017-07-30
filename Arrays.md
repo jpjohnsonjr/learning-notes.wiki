@@ -1,0 +1,21 @@
+## About
+
+Javascript is different from other languages in that it allows "dynamic typing" in arrays, meaning that objects of different types can be stored in the same array. Take for example the following code:
+
+     2 var array = new Array();
+     3 array[0] = "Yaakov";
+     4 array[1] = 2;
+     5 array[2] = function (name) {
+     6   console.log("Hello " + name) {
+     7 };
+     8 array[3] = {course: " HTML, CSS & JS");
+     9 
+    10 console.log(array);
+
+From the above, we can see the following reflected in the console output:
+
+* Line 3: The first position of the array (0) contains a string, `"Yaakov"`
+* Line 4: The second position (1) contains a numeral, `2`
+* Line 5: The third position (2) contains a function
+* Line 8: The fourth position (3) contains an object
+
