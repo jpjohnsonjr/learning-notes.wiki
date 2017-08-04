@@ -28,6 +28,7 @@ Notes from Coursera Johns Hopkins Course
      * [Javascript Types and Common Language Constructs](#jsconstructs)
      * [Objects and Functions in Javascript](#jsobjects)
      * [Arrays, Closures, and Namespaces](#arraysetc)
+   * [Module 4 Assignment](#mod4assignment)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
