@@ -199,5 +199,6 @@ Started June 29, 2017
 #### Arrays, Closures, and Namespaces
 * **Lecture 50: [[Arrays]]**
 * **Lecture 51: [[Closures]]**
+* **Lecture 52: [[Fake Namespaces]]**
 
 
