@@ -201,4 +201,9 @@ Started June 29, 2017
 * **Lecture 51: [[Closures]]**
 * **Lecture 52: [[Fake Namespaces]]**
 
+<a name="mod4assignment"></a>
+### Module 4 Assignment
+
+* [Assignment Description](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment4/Assignment-4.md)
+* [[Annotated Assignment 4 Notes]]
 
