@@ -5,3 +5,4 @@
 * **Step 3**: Create an object, called 'helloSpeaker' to which you will attach the "speak" method and which you will expose to the global context. See Lecture 52, part 1, var helloSpeaker **TWO DRAFTS**
 * **Step 4**: Rewrite the 'speak' function such that it is attached to the helloSpeaker object instead of being a standalone function. **TWO DRAFTS**
 * **Step 5**: Expose the 'helloSpeaker' object to the global scope. Name it 'helloSpeaker' on the global scope as well. See Lecture 52, Part 2. **DONE I _THINK_**
+* **Step 6**: Wrap the entire contents of SpeakGoodbye.js inside of an IIFE. 
