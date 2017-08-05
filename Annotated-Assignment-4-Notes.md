@@ -15,8 +15,7 @@
 
 Assuming the files execute in order, here's what's in my finished blocks:
 
-### `index.html`
-
-| Sublime Text Line | Code | Description |
+| File and Line Number | Code | Description |
 | ---- | ---- | ---- |
-| 6-8 | `<script> var names = [] </script>` | Declares an array with variable name `names`. |
+| index.html Lines 6-8 | `<script> var names = [] </script>` | Uses in-file javascript to declares an array with variable name `names` directly into the HTML file. |
+| index.html Line 9 | `<script src="SpeakHello.js"></script>` | Calls the file `SpeakHello.js" into memory |
