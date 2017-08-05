@@ -9,4 +9,14 @@
 * **Step 7**: Create an object called 'byeSpeaker' (see Step 3 above) **DONE**
 * **Step 8**: Rewrite the 'speak function (see Step 4 above) **DONE**
 * **Step 9**: Expose the 'byeSpeaker' object to the global scope. (see Step 5 above) **DONE**
-* **Step 10**: Loop over the names array and say either 'Hello' or 'Good Bye' using the speak method or either helloSpeaker's or bySpeaker's 'speak' method.
+* **Step 10**: Loop over the names array and say either 'Hello' or 'Good Bye' using the speak method or either helloSpeaker's or bySpeaker's 'speak' method. **DONE**
+
+## Step-by-Step: What's going on?
+
+Assuming the files execute in order, here's what's in my finished blocks:
+
+### `index.html`
+
+| Sublime Text Line | Code | Description |
+| ---- | ---- | ---- |
+| 6-8 | `<script> var names = [] </script>` | Declares an array with variable name `names`. |
