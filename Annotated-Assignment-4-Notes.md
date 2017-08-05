@@ -11,13 +11,4 @@
 * **Step 9**: Expose the 'byeSpeaker' object to the global scope. (see Step 5 above) **DONE**
 * **Step 10**: Loop over the names array and say either 'Hello' or 'Good Bye' using the speak method or either helloSpeaker's or bySpeaker's 'speak' method. **DONE**
 
-## Step-by-Step: What's going on?
 
-Assuming the files execute in order, here's what's in my finished blocks:
-
-| File and Line Number | Code | Description |
-| ---- | ---- | ---- |
-| index.html Lines 6-8 | `<script> var names = [] </script>` | Uses in-file javascript to declares an array with variable name `names` directly into the HTML file. |
-| index.html Line 9 | `<script src="SpeakHello.js"></script>` | Calls the file `SpeakHello.js" into memory |
-| SpeakHello.js Lines 21, 31 | `function (window) { ...  })(window); ` | Wraps the entire script in an "Immediately Invoked Function Expression (IIFE)" |
-| SpeakHello.js Line 22 | `var helloSpeaker = {}`; | Creates an object literal out of a variable called `helloSpeaker` |
