@@ -1,4 +1,5 @@
 ## Procedures
 
 * **Step 1**: Wrap entire contents of script.js inside of an IIFE file. See Lecture 52 Part 2 for details. **DONE**
-* **Step 2**: Wrap entire contents of SpeakHellow.js inside of an IIFE.
+* **Step 2**: Wrap entire contents of SpeakHellow.js inside of an IIFE. **DONE**
+* **Step 3**: Create an object, called 'hellowSpeaker' to which you will attach the "speak" method and which you will expose to the global context. See Lecture 52, part 1, var helloSpeaker
