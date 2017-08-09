@@ -29,6 +29,9 @@ Notes from Coursera Johns Hopkins Course
      * [Objects and Functions in Javascript](#jsobjects)
      * [Arrays, Closures, and Namespaces](#arraysetc)
    * [Module 4 Assignment](#mod4assignment)
+* [Week 5](#Week5)
+   * [Module 5: Using Javascript to Build Web Applications](#webapps)
+     * [Document Object Model Manipulation](#dom)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -208,3 +211,13 @@ Started June 29, 2017
 * [Assignment Description](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment4/Assignment-4.md)
 * [[Annotated Assignment 4 Notes]]
 
+<a name="Week5"></a>
+## Week 5
+Started August 8, 2017
+
+<a name="webapps"></a>
+### Module 5 Using Javascript to Build Web Applications
+
+<a name="dom"></a>
+#### Document Object Model Manipulation
+* **Lecture 53:** DOM Manipulation
