@@ -28,6 +28,6 @@ Take for example the following html code:
     18 </body>
     19 </html>
     20
-
-
+ 
+The `script.js` file contains the code `console.log(document.getElementById("title"));`. In order for it to return the contents of the element with ID `title`, the `<script` code needs to appear at the end of the document -- so, moved to right before `</body>` tag in the example above. Otherwise, it will return `null` to the console as it the `<h1>` element doesn't actually exist yet at the point at which it is declared. 
 
