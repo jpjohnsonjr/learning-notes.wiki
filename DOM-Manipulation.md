@@ -12,21 +12,22 @@ Take for example the following html code:
      2 <html lang="en">
      3   <head>
      4     <meta charset="utf-8">
-     5   </head>
-     6 <body>
-     7   <h1 id="title">Lecture 53</h1>
-     8 
-     9   <p>
-    10     Say hello to 
-    11     <input id="name" type="text"> 
-    12     <button>Say it!</button>
-    13   </p>
-    14 
+     5   <script src="js/script.js"></script>
+     6   </head>
+     7 <body>
+     8   <h1 id="title">Lecture 53</h1>
+     9 
+    10   <p>
+    11     Say hello to 
+    12     <input id="name" type="text"> 
+    13     <button>Say it!</button>
+    14   </p>
     15 
-    16   <div id="content"></div>
-    17 </body>
-    18 </html>
-    19
+    16 
+    17   <div id="content"></div>
+    18 </body>
+    19 </html>
+    20
 
-  
+
 
