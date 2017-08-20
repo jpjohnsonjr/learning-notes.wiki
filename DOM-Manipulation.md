@@ -42,4 +42,9 @@ Take the following simple example; here's an excerpt from the HTML page above:
     13      Say it!
     14   </button>
     15 </p>
+    16 
+    17 
+    18 <div id="content"></div>
+
+Ultimate goal is for the web page itself to output `"Hello " + name`. How to do that:
 
