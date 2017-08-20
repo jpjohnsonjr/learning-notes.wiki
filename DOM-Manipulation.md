@@ -33,7 +33,7 @@ The `script.js` file contains the code `console.log(document.getElementById("tit
 
 ## Using DOM to Manipulate the Page
 
-Take the following simple example:
+Take the following simple example; here's an excerpt from the HTML page above:
 
      9 <p>
     10   Say Hello to
