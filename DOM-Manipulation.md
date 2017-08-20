@@ -46,5 +46,24 @@ Take the following simple example; here's an excerpt from the HTML page above:
     17 
     18 <div id="content"></div>
 
-Ultimate goal is for the web page itself to output `"Hello " + name`. How to do that:
+Ultimate goal is for the web page itself to output `"Hello " + name`. How to do that, using the following snip it of Javascript:
+
+     5 function sayHello(); {
+     6  var name = 
+     7   document.getElementById("name").value;
+     8   var message = "Hello " + name + "!";
+     9 
+    10  document 
+    11    .getElementById("content")
+    12    .textContent = message;
+    13 }
+
+What's going on above? 
+
+* **Line 6** of the Javascript file creates variable `name`
+* **Line 7** of the Javascript file assigns variable `name` the value found in the HTML element with ID `name`, which is a user-defined via a text entry control created in **Line 11** of the HTML file
+* **Line 8** of the Javascript file creates variable `message` and assigns it the concatenated value of `"Hello` + name + "!"`
+* **Line 10** of the Javascript file calls the document object
+
+
 
