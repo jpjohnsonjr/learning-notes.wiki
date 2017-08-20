@@ -65,6 +65,5 @@ What's going on above?
 * **Line 8** of the Javascript file creates variable `message` and assigns it the concatenated value of `"Hello` + name + "!"`
 * **Line 10** of the Javascript file calls the document object
 * **Line 11** of the Javascript file finds the element in the HTML file with ID `content`, which is the `<div>` element in **Line 18** of the HTML file
-* **Line 12** of the Javascript file inserts the value of the variable `message` in this `<div>` tag.
-
+* **Line 12** of the Javascript file inserts the value of the variable `message` in this `<div>` tag. Changing this line to `.innerHTML = message` will render any HTML tags in the script, so if the value in **Line 8** is revised to `<h2>Hello " + name + "!</h2>`, the output will render as an H2.
 
