@@ -64,6 +64,7 @@ What's going on above?
 * **Line 7** of the Javascript file assigns variable `name` the value found in the HTML element with ID `name`, which is a user-defined via a text entry control created in **Line 11** of the HTML file
 * **Line 8** of the Javascript file creates variable `message` and assigns it the concatenated value of `"Hello` + name + "!"`
 * **Line 10** of the Javascript file calls the document object
-
+* **Line 11** of the Javascript file finds the element in the HTML file with ID `content`, which is the `<div>` element in **Line 18** of the HTML file
+* **Line 12** of the Javascript file inserts the value of the variable `message` in this `<div>` tag.
 
 
