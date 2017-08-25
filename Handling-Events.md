@@ -1,0 +1,2 @@
+## About
+One common type of event is the "on*" event, i.e., `onclick` (perform this event upon receiving mouseclick); `onkeydown` (perform this event upon receiving keystroke); `onblur` (perform this event when focus is moved away).
