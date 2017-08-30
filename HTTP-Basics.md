@@ -28,6 +28,8 @@ This command is only issued once the browser already connected to the server, wh
 
 ## Examples of HTTP Methods
 
+A brief list of HTTP methods:
+
 |Method Name|What it Does|
 --
 |Get|*Retrieves the resources
