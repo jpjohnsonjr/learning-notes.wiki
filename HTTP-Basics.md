@@ -30,7 +30,7 @@ This command is only issued once the browser already connected to the server, wh
 
 A brief list of HTTP methods:
 
-|Method Name|What it Does|
+| Method Name | What it Does |
 --
-|Get|*Retrieves the resources
-||*Data is passed to server as part of the URI|
+| Get | *Retrieves the resources
+| | *Data is passed to server as part of the URI |
