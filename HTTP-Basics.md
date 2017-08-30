@@ -32,5 +32,8 @@ A brief list of HTTP methods:
 
 Method Name   | What it Does
 ---   | ---
-Get   | * Retrieves the resources
-   | * Data is passed to server as part of the URI 
+Get   | Retrieves the resources; Data is passed to server as part of the URI
+Post  | Sends data to server in order to be processed; Data is sent in the message body
+
+
+
