@@ -32,6 +32,7 @@ Notes from Coursera Johns Hopkins Course
 * [Week 5](#Week5)
    * [Module 5: Using Javascript to Build Web Applications](#webapps)
      * [Document Object Model Manipulation](#dom)
+     * [Introduction to Ajax](#ajax)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -171,6 +172,8 @@ Started June 18, 2017
 * [Assignment Specs](https://github.com/jhu-ep-coursera/fullstack-course4/blob/master/assignments/assignment3/Assignment-3.md)
   * [[Notes on Module 3 Assignment Specs]]
 
+[Back to top](#start)
+
 <a name="Week4"></a>
 ## Week 4
 Started June 29, 2017
@@ -223,3 +226,7 @@ Started August 8, 2017
 * **Lecture 53: [[DOM Manipulation]]**
 * **Lecture 54: [[Handling Events]]**
 * **Lecture 55: [[The 'event' Argument]]**
+
+<a name="ajax"></a>
+#### Introduction to Ajax
+* **Lecture 56: [[HTTP Basics]]**
