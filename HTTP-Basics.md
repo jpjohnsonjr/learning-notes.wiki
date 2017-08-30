@@ -26,7 +26,7 @@ Example: `GET /index.html?firstName=Yaakov HTTP/1.1`
 
 This command is only issued once the browser already connected to the server, which is why the address looks like a URI and not a URL.
 
-## Examples of HTTP Methods
+### Examples of HTTP Methods
 
 A brief list of HTTP methods:
 
@@ -34,6 +34,21 @@ Method Name   | What it Does
 ---   | ---
 Get   | Retrieves the resources; Data is passed to server as part of the URI
 Post  | Sends data to server in order to be processed; Data is sent in the message body
+
+## HTTP Response Structure
+
+Example:
+
+`HTTP/1.1  200  OK`
+
+First part is HTTP version. Second is response status code. Third is English phrase describing the status code. 
+
+### Common Response Status Codes
+
+* 200 - OK
+* 404 - Not Found
+* 403 - Forbidden
+* 500 - Internal Server Error
 
 
 
