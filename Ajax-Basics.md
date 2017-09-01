@@ -34,3 +34,7 @@ Javascript engine (synchronous) may communicate with:
 * HTML rendering
 * webGL
 * HTTP requestor --> asynchronous
+
+In Ajax request process, the javascript engine continues to execute code even while waiting for a response from an HTTP requestor.
+
+
