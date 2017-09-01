@@ -49,7 +49,7 @@ Next thing is set up a namespace for the utility:
 
 Function that returns an HTTP request object
 
-  function getRequestObject() { 
+    function getRequestObject() { 
       if (window.XMLHttpRequest) { // [1]
         return (new XMLHttpRequest()); 
       } 
