@@ -47,6 +47,22 @@ Next thing is set up a namespace for the utility:
 
     var ajaxUtils = {};
 
+Function that returns an HTTP request object
+
+  function getRequestObject() { 
+      if (window.XMLHttpRequest) {
+        return (new XMLHttpRequest()); 
+      } 
+      else if (window.ActiveXObject) { 
+        // For very old IE browsers (optional)
+        return (new ActiveXObject("Microsoft.XMLHTTP"));
+      }
+      else {
+        global.alert("Ajax is not supported!");
+        return(null);
+      }
+    }
+
 
 
 
