@@ -51,14 +51,14 @@ Function that returns an HTTP request object
 
     function getRequestObject() { 
       if (window.XMLHttpRequest) { // [1]
-        return (new XMLHttpRequest()); 
+        return (new XMLHttpRequest()); [3]
       } 
       else if (window.ActiveXObject) { 
         // For very old IE browsers (optional)
         return (new ActiveXObject("Microsoft.XMLHTTP"));
       }
       else {
-        global.alert("Ajax is not supported!");
+        global.alert("Ajax is not supported!"); [2]
         return(null);
       }
     }
@@ -66,6 +66,23 @@ Function that returns an HTTP request object
 What does the above code do? (Annotations cross referenced against above.)
 
 1. Checks what type of object is available to us.
+2. Just in case a browser does not support this -- probably won't happen
+3. Writes new HTTP request object
 
+Main function:
 
+    ajaxUtils.sendGetRequest = 
+      function(requestUrl, responseHandler) { [1]
+        var request = getRequestObject(); [2]
+        request.onreadystatechange = 
+          function() { 
+            handleResponse(request, responseHandler);
+          };
+        request.open("GET", requestUrl, true);
+        request.send(null); // for POST only
+      };
 
+What is this function doing?
+
+1. Parameters expected: The URL and the response handler that will deal with the response 
+2. Gets the request object and 
