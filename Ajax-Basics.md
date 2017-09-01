@@ -39,4 +39,6 @@ In Ajax request process, the javascript engine continues to execute code even wh
 
 ## Real example
 
-Typical practice is to have a file called `ajax-utils.js`, sits above `script.js` file in HTML. Loaded in browser before script.js. File is wrapped in an IIFE -- Immediately Invoked Function Expression, i.e. `(function (global) { .. })`. 
+Typical practice is to have a file called `ajax-utils.js`, sits above `script.js` file in HTML. Loaded in browser before script.js. File is wrapped in an IIFE -- Immediately Invoked Function Expression, i.e. `(function (global) { .. })(window);`. 
+
+
