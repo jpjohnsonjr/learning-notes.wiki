@@ -75,14 +75,30 @@ Main function:
       function(requestUrl, responseHandler) { [1]
         var request = getRequestObject(); [2]
         request.onreadystatechange = 
-          function() { 
+          function() { [3]
             handleResponse(request, responseHandler);
           };
-        request.open("GET", requestUrl, true);
-        request.send(null); // for POST only
+        request.open("GET", requestUrl, true); [4]
+        request.send(null); // for POST only [5]
       };
 
 What is this function doing?
 
 1. Parameters expected: The URL and the response handler that will deal with the response 
-2. Gets the request object and 
+2. Gets the request object
+3. When server is ready, this is the function that gets called
+4. Opens the request, `true` sets it to an asynchronous request. Setting to false would cause server to wait for a response. We want it to be asynchronous.
+5. Sends the request
+
+When response is "ready", this is the function that gets called:
+
+    function handleResponse(request, responseHandler) { 
+      if ((request.readyState == 4) && 
+         ((request.status == 200) { 
+        responseHandler(request);
+      } 
+    }
+
+Important to note is that the `request.readyState` must be `4` and the `request.status` must be `200`.
+
+
