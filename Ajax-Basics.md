@@ -26,7 +26,7 @@ Response is faster, uses less bandwidth, nicer user experience.
 
 Returns right away. Actual execution is done in a separate thread or process. 
 
-## Browser components
+### Browser components
 
 Javascript engine (synchronous) may communicate with:
 
@@ -37,4 +37,6 @@ Javascript engine (synchronous) may communicate with:
 
 In Ajax request process, the javascript engine continues to execute code even while waiting for a response from an HTTP requestor.
 
+## Real example
 
+Typical practice is to have a file called `ajax-utils.js`, sits above `script.js` file in HTML. Loaded in browser before script.js. File is wrapped in an IIFE -- Immediately Invoked Function Expression, i.e. `(function (global) { .. }`. 
