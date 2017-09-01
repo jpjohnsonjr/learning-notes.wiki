@@ -16,3 +16,21 @@ Web page --> HTTP Request sent by Javascript --> server
 
 Server responds --> Small piece of data that's inserted into current page --> web page
 
+Response is faster, uses less bandwidth, nicer user experience. 
+
+### Synchronous vs. Asynchronous Exection
+
+**Synchronous:** Execution of one instruction at a time. Can't start execution of another instruction until first is finished. 
+
+**Asynchronous:** Execution of more than one instruction at a time.
+
+Returns right away. Actual execution is done in a separate thread or process. 
+
+## Browser components
+
+Javascript engine (synchronous) may communicate with:
+
+* Event queue
+* HTML rendering
+* webGL
+* HTTP requestor --> asynchronous
