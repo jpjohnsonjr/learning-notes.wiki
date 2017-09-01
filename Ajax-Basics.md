@@ -50,7 +50,7 @@ Next thing is set up a namespace for the utility:
 Function that returns an HTTP request object
 
   function getRequestObject() { 
-      if (window.XMLHttpRequest) {
+      if (window.XMLHttpRequest) { // [1]
         return (new XMLHttpRequest()); 
       } 
       else if (window.ActiveXObject) { 
@@ -63,6 +63,9 @@ Function that returns an HTTP request object
       }
     }
 
+What does the above code do? (Annotations cross referenced against above.)
+
+1. Checks what type of object is available to us.
 
 
 
