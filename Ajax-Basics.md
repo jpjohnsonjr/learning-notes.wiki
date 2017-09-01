@@ -101,4 +101,11 @@ When response is "ready", this is the function that gets called:
 
 Important to note is that the `request.readyState` must be `4` and the `request.status` must be `200`.
 
+### Expose utility to the global object
+
+Like so:
+
+    `global$ajaxUtils = ajaxUtils;`
+
+
 
