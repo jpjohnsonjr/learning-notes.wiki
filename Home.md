@@ -33,6 +33,7 @@ Notes from Coursera Johns Hopkins Course
    * [Module 5: Using Javascript to Build Web Applications](#webapps)
      * [Document Object Model Manipulation](#dom)
      * [Introduction to Ajax](#ajax)
+     * [Using Ajax to Connect Restaurant Site with Real Data](#ajaxdata)
 
 <a name="books"></a>
 ## [Recommended Books](https://www.coursera.org/learn/html-css-javascript-for-web-developers/supplement/yZexY/recommended-books)
@@ -232,3 +233,7 @@ Started August 8, 2017
 * **Lecture 56: [[HTTP Basics]]**
 * **Lecture 57: [[Ajax Basics]]**
 * **Lecture 58: [[Processing JSON]]**
+
+<a name="ajaxdata"></a>
+#### Using Ajax to Connect Restaurant Site with Real Data
+* **Lecture 59: [[Fixing Mobile Nav Menu Automatic Collapse]]**
