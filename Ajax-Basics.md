@@ -105,7 +105,42 @@ Important to note is that the `request.readyState` must be `4` and the `request.
 
 Like so:
 
-    `global$ajaxUtils = ajaxUtils;`
+    global$ajaxUtils = ajaxUtils;
+
+## How `ajaxUtils` interacts with the main `script.js` file
+
+The `script.js` file contains the following:
+
+    document.addEventListener("DOMContentLoaded", 
+      function (event) { ... }
+
+Meaning that the function only executes when the Document Object is loaded but hasn't yet loaded css.
+
+### Unobtrusive event binding
+
+The `script.js` file then also contains the following:
+
+    document.querySelector("button") 
+      .addEventListener("click", function () { 
+        var self = this;
+        var name = "";
+
+Meaning to "listen" for when the button is clicked; creates variable `self` which is the document query selector (?) and creates a variable called `name` with no value added to it yet.
+
+Then calls server to get the name:
+
+    $ajaxUtils
+      .sendGetRequest("/data/name.txt",
+        function (request) { 
+          self.name = request.responseText;
+        });
+
+    document.querySelector("#content")
+        .innerHTML = "<h2>Hello " + 
+          self.name + "!";
+    });
+
+This function gives the event binder the URL `/data/name.txt/` and a handler function. However, unless we put this query selector inside the `function (request)`, no value will be returned because it's an asynchronous call, so keeps processing even before finished. 
 
 
 
