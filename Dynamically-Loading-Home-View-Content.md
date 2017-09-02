@@ -4,28 +4,28 @@ On the restaurant web site, all of the main page content will load as a single p
 
 ## How will it work?
 
-1. In the HTML page, the main content will be removed from the HTML document and instead placed inside a `<div>` -- specifically:
+In the HTML page, the main content will be removed from the HTML document and instead placed inside a `<div>` -- specifically:
 
     <div id="main-content" class="container"></div>
 
-2. Content has been placed in a folder called `snippets` with file `home-snippet.html`. Trick is then to insert the main content into that container. 
+Content has been placed in a folder called `snippets` with file `home-snippet.html`. Trick is then to insert the main content into that container. 
 
-3. The `script.js` file contains an immediately invoked function expression with syntax `(function (global) { ... } { ).
+The `script.js` file contains an immediately invoked function expression with syntax `(function (global) { ... } { ).
 
-4. The `script.js` sets namespace as `var dc = {};`.
+The `script.js` sets namespace as `var dc = {};`.
 
-5. The `script.js` sets the homepage as follows: 
+The `script.js` sets the homepage as follows: 
 
     var homeHTML = "snippets/home-snippet.html"
 
-6. The `script.js` includes this "convenience" function for inserting innerHTML for "select":
+The `script.js` includes this "convenience" function for inserting innerHTML for "select":
 
-    `var insertHtml = function (selector, html) {` 
-      `var targetElem = document.querySelector(selector);`
-      `targetElem.innerHTML = html;`
-    `};`
+    var insertHtml = function (selector, html) {
+      var targetElem = document.querySelector(selector);
+      targetElem.innerHTML = html;
+    };
 
-7. Includes also this function to display some kind of icon / animation so that the user knows that something is loading:
+Includes also this function to display some kind of icon / animation so that the user knows that something is loading:
 
     var showLoading = function (selector) { 
       var html = "<div class='text-center'>";
