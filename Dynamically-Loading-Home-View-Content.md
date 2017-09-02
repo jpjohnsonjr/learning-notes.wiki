@@ -20,10 +20,10 @@ On the restaurant web site, all of the main page content will load as a single p
 
 6. The `script.js` includes this "convenience" function for inserting innerHTML for "select":
 
-    var insertHtml = function (selector, html) { 
-      var targetElem = document.querySelector(selector);
-      targetElem.innerHTML = html;
-    };
+    `var insertHtml = function (selector, html) {` 
+      `var targetElem = document.querySelector(selector);`
+      `targetElem.innerHTML = html;`
+    `};`
 
 7. Includes also this function to display some kind of icon / animation so that the user knows that something is loading:
 
