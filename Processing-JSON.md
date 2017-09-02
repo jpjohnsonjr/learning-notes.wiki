@@ -37,3 +37,28 @@ This converts from object to JSON string:
 
     var str = JSON.stringify(obj);
 
+## Example
+
+In original `ajax-utils.js` file, added following arguments to `ajaxUtils.sendGetRequest` and `handleResponse` function: `isJsonResponse`.
+
+In the section of `script.js` that calls the server to get the name, we have this:
+
+    $ajaxUtils 
+      .sendGetRequest("/data/name.json",
+        function (res) { 
+          var message = 
+            res.firstName + " " + res.lastName 
+          if (res.likesChineseFood) { 
+            message += " likes Chinese food";
+          } 
+          else { 
+            message += " doesn't like Chinese food"
+          message += " and uses ";
+          message += res.numberOfDisplays;
+          message += " displays for coding.";
+
+          document.querySelector("#content")
+            .innerHTML = "<h2>" + message + "</h2>"
+        });
+    });
+
