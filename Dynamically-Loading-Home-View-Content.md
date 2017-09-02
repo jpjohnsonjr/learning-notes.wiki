@@ -33,3 +33,5 @@ Includes also this function to display some kind of icon / animation so that the
       insertHtml(selector, html);
     };
 
+(The `.gif` icon referenced here can be created at `www.ajaxload.info`.
+
