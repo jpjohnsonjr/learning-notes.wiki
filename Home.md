@@ -238,3 +238,4 @@ Started August 8, 2017
 #### Using Ajax to Connect Restaurant Site with Real Data
 * **Lecture 59: [[Fixing Mobile Nav Menu Automatic Collapse]]**
 * **Lecture 60: [[Dynamically Loading Home View Content]]**
+* **Lecture 61: [[Dynamically Loading Menu Categories View]]**
