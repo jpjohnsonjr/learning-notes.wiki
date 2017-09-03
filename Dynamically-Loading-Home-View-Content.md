@@ -33,5 +33,19 @@ Includes also this function to display some kind of icon / animation so that the
       insertHtml(selector, html);
     };
 
-(The `.gif` icon referenced here can be created at `www.ajaxload.info`.
+(The `.gif` icon referenced here can be created at `www.ajaxload.info`.)
+
+When page first loads, this code executes:
+
+    showLoading(#main-content");
+    $ajaxUtils.sendGetRequest( 
+      homeHtml,
+      function (responseText) { 
+        document.querySelector(#main-content")
+          .innerHTML = responseText;
+      },
+      false);
+    });
+
+Because passing false as last argument, processes synchronously. Sets inner HTML as whatever the response came back to be. 
 
