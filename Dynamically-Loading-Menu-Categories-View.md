@@ -79,7 +79,7 @@ This is the section that actually builds HTML for the categories based on the da
             function (categoryHtml) { // [3]
               var categoriesViewHtml = 
                 buildCategoriesViewHtml(categories, categoriesTitleHtml, CategoryHtml);
-              insertHtml("#main-content", categoriesViewHtml); 
+              insertHtml("#main-content", categoriesViewHtml); // [4]
              },
              false);
 
@@ -88,3 +88,24 @@ What's going on in this code?
 1. Requests the `categoriesTitleHtml` file. Recall that this was declared as a variable earlier that stores the URL.
 2. Issues a second Ajax request after getting the results of the first one
 3. The request is for the `categoryHtml` snippet. This, too, was declared earlier as a variable that stores that URL. 
+4. Inserts the content in the HTML in the element that has ID "main-content".
+
+What does the `buildCategoriesViewHtml` function look like?
+
+    function buildCategoriesViewHtml(categories, categoriesTitleHtml, categoryHtml) { 
+
+      var finalHtml = categoriesTitleHtml;
+      finalHtml += "<section class='row'>";
+
+      //Loop over categories 
+      for (var i = 0; i < categories.length; i++) { 
+        // Insert category values 
+        var html = categoryHtml;
+        var name = "" + categories[i].name; 
+        var short_name = categories[i].short_name;
+        html = insertProperty(html, "name", name); 
+        html = insertProperty(html,"short_name",short_name);
+      finalHtml += html;
+    } 
+
+
