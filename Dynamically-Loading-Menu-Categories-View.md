@@ -8,3 +8,54 @@ So how can we get the data? That's where a technology called Cross Origin Resour
 
 **Tip:** Looking at JSON data in Chrome developer tools will structure it in a more readable way. 
 
+## Examples
+
+In the example of the restaurant page, two HTML snippets have been created. The first is just a heading for the menu categories page:
+
+    <h2 id="menu-categories-title" class="text-center">Menu Categories</h2>
+    <div class="text-center">
+      ...
+    </div>
+
+The second provides a template for the menu categories:
+
+    <div class="col-md-3 col-sm-4 col-xs-6 col-xxs-12">
+      <a href="#" onclick="$dc.loadMenuItems('{{short_name}}');">
+        <div class="category-title"> 
+          <img width="200" height="200" src="images/
+          menu/{{short_name}}/{{short_name}}.jpg" alt="{{name}}">
+          <span>{{name}}</span>
+        </div>
+      </a>
+    </div>
+
+As we get an array of these categories, will loop over the snippet, make a copy of it, and insert HTML and keep building the HTML.
+
+The double-curly braces (`{{...}}`) known as "mustaches", have the properties that are to be inserted in the HTML. Every time the loop passes over the array, the "short name" property names will be substituted for the "short name" of the menu item.
+
+## Javascript role
+
+The `script.js` file declares variables for a series of URLs. For example, take the following code:
+
+    var homeHtml = "snippets/home-snippet.html";
+    var allCategoriesUrl = 
+       "http://davids-restaurant.herokuapp.com/categories.json"; // [1]
+    var categoriesTitleHtml = "snippets/categories-title-snippet.html"; [2]
+    var categoryHtml = "snippets/category-snippet.html";
+
+What's going on in this code?
+
+1. Returns all of the categories that we have in our menu as adjacent string 
+2. Passes snippets of code
+
+The `script.js` also includes this section that returns the values that will fill the menu categories. Here's what it looks like:
+
+    var insertProperty = function (string, propName, propValue) { 
+      var propToReplace = "{{" + propName + "}}";
+      string = string 
+        .replace(new RegExp(propToReplace, "g"), propValue);
+      return string;
+    }
+
+This is the function that takes values from the JSON file and replaces them in the code snippet of different menu categories.
+
