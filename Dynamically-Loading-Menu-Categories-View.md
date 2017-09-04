@@ -59,3 +59,27 @@ The `script.js` also includes this section that returns the values that will fil
 
 This is the function that takes values from the JSON file and replaces them in the code snippet of different menu categories.
 
+Here's the function that loads the menu categories view:
+
+    dc.loadMenuCategories = function () { 
+      showLoading("#main-content");
+      $ajaxUtils.sendGetRequest( 
+        allCategoriesUrl, 
+        buildAndShowCategoriesHTML);
+    }
+
+This is the section that actually builds HTML for the categories based on the data from the server
+
+    function buildAndShowCategoriesHTML (categories) { 
+      $ajaxUtils.sendGetRequest( 
+        categoriesTitleHtml, 
+        function (categoriesTitleHtml) { 
+          $ajaxUtils.sendGetRequest( 
+            categoryHtml,
+            function (categoryHtml) { 
+              var categoriesViewHtml = 
+                buildCategoriesViewHtml(categories, categoriesTitleHtml, CategoryHtml);
+              insertHtml("#main-content", categoriesViewHtml); 
+             },
+             false);
+
