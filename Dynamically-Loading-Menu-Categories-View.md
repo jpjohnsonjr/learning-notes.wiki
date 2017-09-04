@@ -72,14 +72,19 @@ This is the section that actually builds HTML for the categories based on the da
 
     function buildAndShowCategoriesHTML (categories) { 
       $ajaxUtils.sendGetRequest( 
-        categoriesTitleHtml, 
+        categoriesTitleHtml, // [1]
         function (categoriesTitleHtml) { 
-          $ajaxUtils.sendGetRequest( 
+          $ajaxUtils.sendGetRequest( // [2] 
             categoryHtml,
-            function (categoryHtml) { 
+            function (categoryHtml) { // [3]
               var categoriesViewHtml = 
                 buildCategoriesViewHtml(categories, categoriesTitleHtml, CategoryHtml);
               insertHtml("#main-content", categoriesViewHtml); 
              },
              false);
 
+What's going on in this code? 
+
+1. Requests the `categoriesTitleHtml` file. Recall that this was declared as a variable earlier that stores the URL.
+2. Issues a second Ajax request after getting the results of the first one
+3. The request is for the `categoryHtml` snippet. This, too, was declared earlier as a variable that stores that URL. 
