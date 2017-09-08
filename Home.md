@@ -240,3 +240,4 @@ Started August 8, 2017
 * **Lecture 60: [[Dynamically Loading Home View Content]]**
 * **Lecture 61: [[Dynamically Loading Menu Categories View]]**
 * **Lecture 62: [[Dynamically Loading Single Category View]]**
+* **Lecture 63: [[Changing 'active' Button Style Through Javascript]]
