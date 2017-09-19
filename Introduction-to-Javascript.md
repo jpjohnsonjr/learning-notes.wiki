@@ -4,4 +4,5 @@ Notes from Coding Academy
 ## Contents
 
 * [[Data Types]]
+* [[Methods - Built-in]]
 * [[Properties]]
