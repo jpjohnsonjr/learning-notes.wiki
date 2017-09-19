@@ -4,3 +4,4 @@ Notes from Coding Academy
 ## Contents
 
 * [[Data Types]]
+* [[Properties]]
