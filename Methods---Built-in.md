@@ -1,0 +1,1 @@
+Methods calculate new information as needed. When built-in methods are called on an instance, they perform actions that generate an output. For example, `console.log('Hello'.toUpperCase())` will change the word "Hello" to "HELLO".
