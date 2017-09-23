@@ -4,5 +4,6 @@ Notes from Coding Academy [Introduction to JavaScript](https://www.codecademy.co
 ## Contents
 
 * [[Data Types]]
+* [[Libraries]]
 * [[Methods - Built-in]]
 * [[Properties]]
