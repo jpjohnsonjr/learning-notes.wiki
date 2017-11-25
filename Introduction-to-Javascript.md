@@ -3,7 +3,12 @@ Notes from Coding Academy [Introduction to JavaScript](https://www.codecademy.co
 
 ## Contents
 
+### Basic Concepts
+
 * [[Data Types]]
 * [[Libraries]]
 * [[Methods - Built-in]]
 * [[Properties]]
+
+### Variables
+
