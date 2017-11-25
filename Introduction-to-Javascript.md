@@ -12,3 +12,5 @@ Notes from Coding Academy [Introduction to JavaScript](https://www.codecademy.co
 
 ### Variables
 
+* [[Declaring Variables]]
+
