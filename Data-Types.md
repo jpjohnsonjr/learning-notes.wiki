@@ -5,5 +5,7 @@ The "building blocks of all languages." Javascript has four _primitive data type
 * _Booleans_ &mdash; Either true or false with no quotations.
 * _Null_ &mdash; Can only be null.
 
+Return to [[Introduction-to-Javascript]].
+
 
  
