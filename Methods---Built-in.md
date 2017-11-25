@@ -3,4 +3,4 @@ Methods calculate new information as needed. When built-in methods are called on
 * `console.log('Hello'.toUpperCase())` will change the word "Hello" to "HELLO".
 * `.startsWith('Hey'.startsWith('H')` returns `true`
 
-The JavaScript documentation provides a list of [built-in string methods](https://www.codecademy.com/courses/learn-javascript-introduction/lessons/introduction-to-javascript/exercises/built-in-methods?action=lesson_resume&course_redirect=introduction-to-javascript).
+The JavaScript documentation provides a list of [built-in string methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/prototype).
