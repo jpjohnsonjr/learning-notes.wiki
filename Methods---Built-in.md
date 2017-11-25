@@ -4,3 +4,5 @@ Methods calculate new information as needed. When built-in methods are called on
 * `.startsWith('Hey'.startsWith('H')` returns `true`
 
 The JavaScript documentation provides a list of [built-in string methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/prototype).
+
+Return to [[Introduction-to-Javascript]].
