@@ -2,4 +2,8 @@ An _instance_ is an individual case of a data type. Every instance has additiona
 
     console.log('Hello'.length);
 
+This will return the length of the string, in this case, 5.
+
+Return to [[Introduction-to-Javascript]].
+
 
