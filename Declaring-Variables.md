@@ -26,5 +26,14 @@ This will return the error `TypeError: Assignment to constant variable'. The fol
     meal = `Tacos`;
     console.log(meal);
 
+### Setting a Boolean Value
+
+Examples:
+
+* `let changeMe = true;`
+* `changeMe = false;`
+
+
+
 
 
