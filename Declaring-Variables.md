@@ -33,6 +33,38 @@ Examples:
 * `let changeMe = true;`
 * `changeMe = false;`
 
+### Creating an Undefined Variable
+
+It is also possible to create a variable but not assign a value; JavaScript will create space for the variable in memory and set it to `undefined`, which is the fifth and final primitive data type. Example:
+
+    let notDefined;
+    console.log(notDefined);
+
+### Mathematical Assignment Operators
+
+Example:
+
+    let x = 4;
+    x = x + 1;
+
+The above creates the variable `x` and then increases its value by 1. Other operators:
+
+    let x = 4;
+    x += 2; // x now equals 6
+
+    let y = 4;
+    y -= 2; // y now equals 2
+
+    let z = 4;
+    z *= 2; // z now equals 8
+
+    let r = 4;
+    r++; // r now equals 5 (incremented by 1)
+
+    let t = 4;
+    t--; // t now equals 3 (decremented by 1)
+
+
 
 
 
