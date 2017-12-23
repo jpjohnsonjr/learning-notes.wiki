@@ -76,5 +76,7 @@ Newest version of JavaScript also allows this to be done this way:
 
     console.log(`I own a pet ${myPet}.`);
 
-Not necessary to use the `+` operator or close and re-open the string using this technique, but must use backticks instead of single quotes (```);
+Not necessary to use the `+` operator or close and re-open the string using this technique, but must use backticks instead of single quotes (`);
+
+
 
