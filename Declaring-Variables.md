@@ -7,7 +7,24 @@ There are two basic ways to declare variables:
     const myName = 'Arya';
     console.log(myName);
 
-The `=` is the _assignment operator_. The variable value is `Arya` in this case.
+The `=` is the _assignment operator_. The variable value is `Arya` in this case. Other examples:
 
-**`let`** &mdash; 
+    const entree = 'Enchiladas';
+    const price = 12;
+
+**`let`** &mdash; Creates a new variable with a value that can be changed. 
+
+Example: The following will throw an error message:
+
+    const entree = 'Enchiladas';
+    entree = 'Tacos';
+
+This will return the error `TypeError: Assignment to constant variable'. The following would not:
+
+    let meal = `Enchiladas`
+    console.log(meal);
+    meal = `Tacos`;
+    console.log(meal);
+
+
 
