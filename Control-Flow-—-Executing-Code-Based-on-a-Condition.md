@@ -34,5 +34,16 @@ The following outputs if `userName` has no value and `knowsJavaScript` is `false
       console.log('Great! Get ready to learn something new!');
     }
 
+### Truthiness of Variables
+
+All variables and conditions have a "truthy" or "falsy" value. "All variables that have been created and set are truthy (and will evaluate to try if they are the condition of a control flow statement) unless they contain" one of seven values:
+
+* `false`
+* `0` and `-0`
+* `""` and `''` (empty strings)
+* `null`
+* `undefined`
+* `NaN` (Not a Number)
+* `document.all`
 
      
