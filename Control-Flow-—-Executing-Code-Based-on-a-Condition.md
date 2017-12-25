@@ -59,4 +59,24 @@ For example, in the following control flow statement, one statement will output 
 #### The NOT operator (`!`)
 
 Control flow statements can be executed based on a condition of `true` but also `false`. For example, `if (isRaining) ...` will perform the `if` operation if the "truthy" condition of `isRaining` is encountered and otherwise perform the `else` operation. In contrast, `if(!isRaining) ...` will perform the `if` operation if the _"falsy"_ condition is encountered and otherwise perform the `else` operation. 
+
+### Comparison Operators
+
+The following operators evaluate to either `true` or `false`:
+
+* Less than: `<`
+* Less than or equal to: `<=`
+* Greater than: `>`
+* Greater than or equal to: `>=`
+
+Example:
+
+    let hungerLevel = 10;
+    if (hungerLevel > 7) { 
+      console.log('Time to eat!');
+    } else { 
+      console.log('We can eat later!');
+    }
+
+
      
