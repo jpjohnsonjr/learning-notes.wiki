@@ -46,4 +46,15 @@ All variables and conditions have a "truthy" or "falsy" value. "All variables th
 * `NaN` (Not a Number)
 * `document.all`
 
+For example, in the following control flow statement, one statement will output if `wordCount` has a value, the other if it is set to 0.
+
+    let wordCount = 10;
+   
+    if (wordCount) { 
+      console.log("Great! You've started your work!");
+    } else { 
+      console.log('Better get to work!');
+    }
+
+
      
