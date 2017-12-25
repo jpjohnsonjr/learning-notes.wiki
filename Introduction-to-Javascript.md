@@ -14,3 +14,6 @@ Notes from Coding Academy [Introduction to JavaScript](https://www.codecademy.co
 
 * [[Declaring Variables and Setting Their Values]]
 
+### Control Flow
+
+* [[Control Flow &mdash; Executing Code Based on a Condition]]
