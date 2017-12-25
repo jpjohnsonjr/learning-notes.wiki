@@ -56,5 +56,7 @@ For example, in the following control flow statement, one statement will output 
       console.log('Better get to work!');
     }
 
+#### The NOT operator (`!`)
 
+Control flow statements can be executed based on a condition of `true` but also `false`. For example, `if (isRaining) ...` will 
      
