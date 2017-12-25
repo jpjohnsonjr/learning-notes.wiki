@@ -58,5 +58,5 @@ For example, in the following control flow statement, one statement will output 
 
 #### The NOT operator (`!`)
 
-Control flow statements can be executed based on a condition of `true` but also `false`. For example, `if (isRaining) ...` will 
+Control flow statements can be executed based on a condition of `true` but also `false`. For example, `if (isRaining) ...` will perform the `if` operation if the "truthy" condition of `isRaining` is encountered and otherwise perform the `else` operation. In contrast, `if(!isRaining) ...` will perform the `if` operation if the _"falsy"_ condition is encountered and otherwise perform the `else` operation. 
      
